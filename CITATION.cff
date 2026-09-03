@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: >-
+  If you use this dataset, please cite it using the metadata below.
+  学术引用请用以下元数据;CC 许可的署名义务另见 LICENSE(引用格式不替代 CC attribution)。
+  The DOI below is the concept DOI (resolves to the latest version); per-version DOIs are listed on Zenodo — cite the version DOI when reproducibility matters.
+  下方 DOI 为恒定(concept)DOI,指向最新版;各版本 DOI 见 Zenodo,需精确复现请引版本 DOI。
+title: "SheWrote 她写过: Women Poets of Premodern China — a gender-annotated open dataset of classical Chinese poetry"
+authors:
+  - family-names: Cao
+    given-names: Teeny
+type: dataset
+doi: 10.5281/zenodo.21740481
+version: v1.5.52
+date-released: 2026-09-02
+url: "https://shewrote.teenycao.com"
+repository-code: "https://github.com/teenycao/shewrote"
+keywords:
+  - Chinese poetry
+  - women writers
+  - gender annotation
+  - digital humanities
+  - CBDB

@@ -1,0 +1,116 @@
+SheWrote — Licensing
+
+This repository contains code, upstream corpus texts, CBDB-derived data, and
+SheWrote's original contributions, licensed separately as set out below.
+These terms cover the SheWrote classical-poetry dataset only; future sibling
+datasets (e.g. a calligraphy dataset) will carry their own terms.
+
+1. CODE — the code files included in this repository (currently scripts/):
+   MIT License (full text below).
+
+2. POEM TEXTS — the historical poems themselves are believed to be in the
+   public domain; SheWrote claims no rights over them, and no modern editorial
+   additions (modern punctuation editions, annotations, translations by third
+   parties) are knowingly included unless separately identified. The digitized
+   text files are redistributed from upstream corpora under their MIT
+   licenses: chinese-poetry and Werneror/Poetry.
+
+3. CBDB-DERIVED DATA — CBDB source material is provided by the China
+   Biographical Database Project (CBDB, Harvard University) under
+   CC BY-NC-SA 4.0; SheWrote applies that license to the CBDB-derived layer
+   identified in the license map (data/README.md#license-map). In outline:
+   the dynasty / person_id / name matching columns of women_poems.csv; the
+   biographical fields of women_profiles.csv rows whose `supplement` column
+   is empty; and CBDB-derived biographical fields in curated tables, which
+   remain under this section wherever they appear.
+   Suggested attribution: "Contains data derived from the China Biographical
+   Database Project (CBDB), https://projects.iq.harvard.edu/cbdb, licensed
+   CC BY-NC-SA 4.0; matched and modified by SheWrote."
+   https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+4. SHEWROTE ORIGINAL DATA (structured) — the independently researched and
+   verified structured data created by this project, licensed CC BY 4.0.
+   This covers the tables under data/curated/ (absent_works.csv, aliases.csv,
+   curated_lines.csv, curated_people.csv, curated_poems.csv,
+   field_overrides.csv, overrides.csv, person_notes.csv,
+   poem_annotations.csv, poem_exclusions.csv, poem_fragments.csv,
+   slug_lock.csv, supplement_people.csv, supplement_poems.csv,
+   text_corrections.csv), the `layer` column of
+   women_poems.csv, and the independently-verified fields of
+   women_profiles.csv rows whose `supplement` column is 1. Short evidentiary
+   note fields in these tables (e.g. source_note, basis, note) are licensed
+   with the structured data under this section —
+   EXCEPT, in every table:
+   (a) columns carrying historical poem text (e.g. supplement_poems.text,
+       curated_lines.line, the old/new text values of text_corrections.csv),
+       which remain public domain per section 2;
+   (b) reader-facing annotation prose, which is not distributed in this
+       dataset — see section 5;
+   (c) fields whose content derives from CBDB (e.g. CBDB-sourced birth/death
+       years or aliases in supplement_people.csv rows with a non-empty
+       cbdb_id), section 3. Pending the field-level provenance map, treat
+       biographical fields of cbdb-linked supplement rows conservatively as
+       section 3.
+   Attribution: SheWrote (她写过), https://shewrote.teenycao.com — please
+   keep the license notice and indicate changes, per CC BY 4.0.
+   https://creativecommons.org/licenses/by/4.0/
+
+5. SHEWROTE ORIGINAL PROSE — the narrative documents of this repository
+   (README.md, README.zh.md, llms.txt, docs/) and the project-original
+   figures under article/figs/: CC BY-NC-SA 4.0. Attribution: SheWrote
+   (她写过), https://shewrote.teenycao.com. For commercial licensing,
+   contact the maintainer, Teeny Cao (teenycao).
+   https://creativecommons.org/licenses/by-nc-sa/4.0/
+   Reader-facing annotation prose (poem annotations, biographical sketches,
+   and other narrative text shown on the SheWrote website) is NOT part of
+   this dataset: the curated tables here carry only structured fields and
+   short evidentiary notes. That prose is © SheWrote, all rights reserved.
+
+SCOPE OF RIGHTS. The licenses above apply to the extent that SheWrote holds
+copyright, compilation rights, or applicable database rights in the material.
+Historical texts and unprotectable facts are not given new exclusive rights
+by this notice: the public-domain poems remain public domain, and faithful
+transcription is not claimed as a new work. What SheWrote licenses is its
+original annotation, textual-criticism notes, documentation, and the original
+selection and arrangement of the dataset. Upstream materials remain governed
+by their own licenses and rights status.
+
+MIXED OUTPUTS. data/out/women_profiles.csv (and .json) contains separately
+identified components under different licenses: the `supplement` column and
+the license map identify which section applies to each row and field. The
+data/curated/ tables are the canonical sources for SheWrote's curated and
+supplemental components; CBDB-derived components originate from the CBDB
+inputs described in docs/methodology.md. Downstream users who need clean
+single-license material for the SheWrote original layer should build from
+the curated tables.
+
+TRADEMARKS. "她写过" and "SheWrote", and the project's logos and seals, are
+trademarks of the maintainer and are NOT licensed by any of the above.
+
+The SheWrote classical-poetry public dataset will remain publicly accessible
+at no charge. This commitment covers the published dataset artifacts of this
+repository; it does not extend to personal information, internal working
+materials, or future sibling datasets.
+
+----------------------------------------------------------------------
+MIT License (for the code)
+
+Copyright (c) 2026 Teeny Cao (teenycao)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

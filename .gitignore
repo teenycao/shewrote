@@ -1,0 +1,30 @@
+data/raw/
+data/interim/
+data/out/site/
+.DS_Store
+__pycache__/
+*.pyc
+node_modules/
+package.json
+package-lock.json
+# 开源字体体积大不入库;scripts/fetch_fonts.py 可下载
+assets/fonts/*.ttf
+assets/fonts/*.otf
+# 渲染中间产物与脚本输出:体积大、可重新生成,不入库(防大文件入 git 历史,规则须留在本文件)
+render/
+output/
+# 视频工程:源码入库,大二进制与可再生缓存不入库
+videos/*/final/
+videos/*/source/
+videos/*/renders/
+videos/*/refs/
+videos/*/references/
+videos/*/assets/
+videos/*/keyframes/
+videos/*/i2v/
+videos/*/snapshots/
+videos/*/.media/
+videos/*/.thumbnails/
+videos/*/cache/
+videos/*/chk/
+videos/*/node_modules/

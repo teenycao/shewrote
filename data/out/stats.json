@@ -1,0 +1,58 @@
+{
+ "generated": "2026-09-02",
+ "inputs": {
+  "cbdb": "cbdb_20260627.sqlite3",
+  "chinese_poetry": "clone 2026-07-03",
+  "werneror_poetry": "clone 2026-07-03"
+ },
+ "layers": {
+  "A": {
+   "label": "Tang-Song (chinese-poetry)",
+   "poems_total": 333427,
+   "buckets": {
+    "resolved": 217880,
+    "multi_consensus": 83926,
+    "unmatched": 9156,
+    "multi": 6942,
+    "era_conflict": 5802,
+    "monk": 4342,
+    "anonymous": 3591,
+    "institutional": 1640,
+    "shi_pattern": 99,
+    "excluded_from_female_subset": 49
+   },
+   "female_poems": 1182,
+   "female_poems_share_of_all": 0.003545,
+   "female_poems_share_of_gender_known": 0.003926,
+   "female_authors_resolved": 142,
+   "authors_resolved": 5934,
+   "female_author_share": 0.02393,
+   "poems_per_author_female": 8.3,
+   "poems_per_author_male": 37.3
+  },
+  "B": {
+   "label": "pre-Qin through Qing (Werneror/Poetry)",
+   "poems_total": 763508,
+   "buckets": {
+    "resolved": 430161,
+    "multi_consensus": 250027,
+    "unmatched": 43673,
+    "multi": 13507,
+    "monk": 10377,
+    "era_conflict": 8577,
+    "anonymous": 5143,
+    "institutional": 1760,
+    "shi_pattern": 233,
+    "excluded_from_female_subset": 50
+   },
+   "female_poems": 11779,
+   "female_poems_share_of_all": 0.015427,
+   "female_poems_share_of_gender_known": 0.017351,
+   "female_authors_resolved": 977,
+   "authors_resolved": 11745,
+   "female_author_share": 0.083184,
+   "poems_per_author_female": 11.3,
+   "poems_per_author_male": 38.8
+  }
+ }
+}
