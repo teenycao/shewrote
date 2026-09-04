@@ -1,0 +1,1732 @@
+{
+ "profile": "tabular-data-package",
+ "name": "shewrote-curated",
+ "version": "1.6.0",
+ "title": "SheWrote 她写过 · curated tables (sources model v2)",
+ "description": "Mixed-license package: each resource carries its own licenses; the authoritative file/table/column map is LICENSE and data/README.md#license-map. person_id values share one namespace across CBDB ids (from the upstream CBDB snapshot) and SheWrote-assigned synthetic ids (9000xxxx, in curated_people.csv / supplement_people.csv).",
+ "licenses": [
+  {
+   "name": "CC-BY-4.0",
+   "path": "https://creativecommons.org/licenses/by/4.0/",
+   "title": "SheWrote original structured data (LICENSE §4)"
+  },
+  {
+   "name": "other-pd",
+   "title": "historical poem text: public domain (LICENSE §2)"
+  },
+  {
+   "name": "CC-BY-NC-SA-4.0",
+   "path": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "title": "CBDB-derived biographical fields on rows with a CBDB id (LICENSE §3)"
+  }
+ ],
+ "resources": [
+  {
+   "name": "sources",
+   "path": "curated/sources.csv",
+   "profile": "tabular-data-resource",
+   "format": "csv",
+   "encoding": "utf-8",
+   "dialect": {
+    "lineTerminator": "auto"
+   },
+   "schema": {
+    "fields": [
+     {
+      "name": "source_id",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "unique": true,
+       "pattern": "^S\\d{4}$"
+      }
+     },
+     {
+      "name": "work_key",
+      "type": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "title",
+      "type": "string"
+     },
+     {
+      "name": "compiler",
+      "type": "string"
+     },
+     {
+      "name": "edition",
+      "type": "string"
+     },
+     {
+      "name": "holder",
+      "type": "string"
+     },
+     {
+      "name": "kind",
+      "type": "string",
+      "constraints": {
+       "enum": [
+        "总集",
+        "别集",
+        "方志",
+        "正史经部",
+        "诗话笔记",
+        "石刻",
+        "今人著作",
+        "小说传奇",
+        "数据库"
+       ]
+      }
+     },
+     {
+      "name": "id_scheme",
+      "type": "string",
+      "constraints": {
+       "enum": [
+        "nlc_call",
+        "doi",
+        "isbn",
+        "archive_org",
+        "wikisource"
+       ]
+      }
+     },
+     {
+      "name": "id_value",
+      "type": "string"
+     },
+     {
+      "name": "replaced_by",
+      "type": "string",
+      "constraints": {
+       "pattern": "^S\\d{4}$"
+      }
+     },
+     {
+      "name": "note",
+      "type": "string",
+      "maxLength": 60,
+      "description": "≤40 汉字(maxLength 按字符计,含标点 ≤60);定位补充与结论级边界"
+     }
+    ],
+    "primaryKey": [
+     "source_id"
+    ],
+    "foreignKeys": [
+     {
+      "fields": "replaced_by",
+      "reference": {
+       "resource": "sources",
+       "fields": "source_id"
+      }
+     }
+    ],
+    "missingValues": [
+     ""
+    ]
+   },
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/",
+     "title": "SheWrote original structured data (LICENSE §4)"
+    }
+   ]
+  },
+  {
+   "name": "people_sources",
+   "path": "curated/people_sources.csv",
+   "profile": "tabular-data-resource",
+   "format": "csv",
+   "encoding": "utf-8",
+   "dialect": {
+    "lineTerminator": "auto"
+   },
+   "schema": {
+    "fields": [
+     {
+      "name": "ps_id",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "unique": true,
+       "pattern": "^PS\\d{4}$"
+      }
+     },
+     {
+      "name": "person_id",
+      "type": "integer",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "claim",
+      "type": "string",
+      "constraints": {
+       "enum": [
+        "name",
+        "alias",
+        "dynasty",
+        "dates",
+        "place",
+        "status",
+        "identity",
+        "bio",
+        "works_extent"
+       ]
+      }
+     },
+     {
+      "name": "source_id",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "pattern": "^S\\d{4}$"
+      }
+     },
+     {
+      "name": "locator_type",
+      "type": "string",
+      "constraints": {
+       "enum": [
+        "juan",
+        "folio",
+        "page",
+        "entry",
+        "section"
+       ]
+      }
+     },
+     {
+      "name": "locator_value",
+      "type": "string"
+     },
+     {
+      "name": "locator_end",
+      "type": "string"
+     },
+     {
+      "name": "role",
+      "type": "string",
+      "constraints": {
+       "enum": [
+        "primary",
+        "corroborating",
+        "contradicting",
+        "secondary_research",
+        "exclusion_target",
+        "cross_reference"
+       ]
+      }
+     },
+     {
+      "name": "main",
+      "type": "string",
+      "constraints": {
+       "enum": [
+        "1"
+       ]
+      }
+     },
+     {
+      "name": "status",
+      "type": "string",
+      "constraints": {
+       "enum": [
+        "accepted",
+        "disputed",
+        "open"
+       ]
+      }
+     },
+     {
+      "name": "qualification",
+      "type": "string",
+      "constraints": {
+       "enum": [
+        "stated",
+        "alt_reading",
+        "traditionally",
+        "doubtful",
+        "circa",
+        "according_to"
+       ]
+      }
+     },
+     {
+      "name": "named_as",
+      "type": "string"
+     },
+     {
+      "name": "accessed",
+      "type": "date"
+     },
+     {
+      "name": "note",
+      "type": "string",
+      "maxLength": 60,
+      "description": "≤40 汉字(maxLength 按字符计,含标点 ≤60);定位补充与结论级边界"
+     }
+    ],
+    "primaryKey": [
+     "ps_id"
+    ],
+    "foreignKeys": [
+     {
+      "fields": "source_id",
+      "reference": {
+       "resource": "sources",
+       "fields": "source_id"
+      }
+     }
+    ],
+    "missingValues": [
+     ""
+    ]
+   },
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/",
+     "title": "SheWrote original structured data (LICENSE §4)"
+    }
+   ]
+  },
+  {
+   "name": "supplement_people",
+   "path": "curated/supplement_people.csv",
+   "profile": "tabular-data-resource",
+   "format": "csv",
+   "encoding": "utf-8",
+   "dialect": {
+    "lineTerminator": "auto"
+   },
+   "schema": {
+    "fields": [
+     {
+      "name": "person_id",
+      "type": "integer",
+      "constraints": {
+       "required": true,
+       "unique": true
+      }
+     },
+     {
+      "name": "name",
+      "type": "string"
+     },
+     {
+      "name": "name_pinyin",
+      "type": "string"
+     },
+     {
+      "name": "dynasty",
+      "type": "string"
+     },
+     {
+      "name": "birth_year",
+      "type": "integer"
+     },
+     {
+      "name": "death_year",
+      "type": "integer"
+     },
+     {
+      "name": "aliases",
+      "type": "string"
+     },
+     {
+      "name": "statuses",
+      "type": "string"
+     },
+     {
+      "name": "place",
+      "type": "string"
+     },
+     {
+      "name": "in_mqww",
+      "type": "string"
+     },
+     {
+      "name": "cbdb_id",
+      "type": "integer"
+     },
+     {
+      "name": "cbdb_match",
+      "type": "string",
+      "constraints": {
+       "enum": [
+        "kin",
+        "name_alias_place",
+        "name_only",
+        "synthetic"
+       ]
+      }
+     },
+     {
+      "name": "cbdb_rejected_ids",
+      "type": "string"
+     },
+     {
+      "name": "date_precision",
+      "type": "string",
+      "constraints": {
+       "enum": [
+        "exact",
+        "circa",
+        "range",
+        "unknown"
+       ]
+      }
+     },
+     {
+      "name": "date_basis",
+      "type": "string",
+      "constraints": {
+       "enum": [
+        "stated",
+        "inferred"
+       ]
+      }
+     },
+     {
+      "name": "date_research",
+      "type": "string",
+      "constraints": {
+       "enum": [
+        "not_checked",
+        "partial",
+        "checked"
+       ]
+      }
+     },
+     {
+      "name": "note",
+      "type": "string",
+      "maxLength": 60,
+      "description": "≤40 汉字(maxLength 按字符计,含标点 ≤60);定位补充与结论级边界"
+     }
+    ],
+    "primaryKey": [
+     "person_id"
+    ],
+    "foreignKeys": [],
+    "missingValues": [
+     ""
+    ]
+   },
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/",
+     "title": "SheWrote original structured data (LICENSE §4)"
+    },
+    {
+     "name": "CC-BY-NC-SA-4.0",
+     "path": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+     "title": "CBDB-derived biographical fields on rows with a CBDB id (LICENSE §3)"
+    }
+   ]
+  },
+  {
+   "name": "curated_people",
+   "path": "curated/curated_people.csv",
+   "profile": "tabular-data-resource",
+   "format": "csv",
+   "encoding": "utf-8",
+   "dialect": {
+    "lineTerminator": "auto"
+   },
+   "schema": {
+    "fields": [
+     {
+      "name": "curated_id",
+      "type": "integer",
+      "constraints": {
+       "required": true,
+       "unique": true
+      }
+     },
+     {
+      "name": "corpus_key",
+      "type": "string"
+     },
+     {
+      "name": "name",
+      "type": "string"
+     },
+     {
+      "name": "name_pinyin",
+      "type": "string"
+     },
+     {
+      "name": "dynasty",
+      "type": "string"
+     },
+     {
+      "name": "birth_year",
+      "type": "integer"
+     },
+     {
+      "name": "death_year",
+      "type": "integer"
+     },
+     {
+      "name": "aliases",
+      "type": "string"
+     },
+     {
+      "name": "statuses",
+      "type": "string"
+     },
+     {
+      "name": "place",
+      "type": "string"
+     },
+     {
+      "name": "kind",
+      "type": "string"
+     },
+     {
+      "name": "cbdb_match",
+      "type": "string",
+      "constraints": {
+       "enum": [
+        "kin",
+        "name_alias_place",
+        "name_only",
+        "synthetic"
+       ]
+      }
+     },
+     {
+      "name": "cbdb_rejected_ids",
+      "type": "string"
+     },
+     {
+      "name": "date_precision",
+      "type": "string",
+      "constraints": {
+       "enum": [
+        "exact",
+        "circa",
+        "range",
+        "unknown"
+       ]
+      }
+     },
+     {
+      "name": "date_basis",
+      "type": "string",
+      "constraints": {
+       "enum": [
+        "stated",
+        "inferred"
+       ]
+      }
+     },
+     {
+      "name": "date_research",
+      "type": "string",
+      "constraints": {
+       "enum": [
+        "not_checked",
+        "partial",
+        "checked"
+       ]
+      }
+     },
+     {
+      "name": "note",
+      "type": "string",
+      "maxLength": 60,
+      "description": "≤40 汉字(maxLength 按字符计,含标点 ≤60);定位补充与结论级边界"
+     }
+    ],
+    "primaryKey": [
+     "curated_id"
+    ],
+    "foreignKeys": [],
+    "missingValues": [
+     ""
+    ]
+   },
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/",
+     "title": "SheWrote original structured data (LICENSE §4)"
+    },
+    {
+     "name": "CC-BY-NC-SA-4.0",
+     "path": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+     "title": "CBDB-derived biographical fields on rows with a CBDB id (LICENSE §3)"
+    }
+   ]
+  },
+  {
+   "name": "supplement_poems",
+   "path": "curated/supplement_poems.csv",
+   "profile": "tabular-data-resource",
+   "format": "csv",
+   "encoding": "utf-8",
+   "dialect": {
+    "lineTerminator": "auto"
+   },
+   "schema": {
+    "fields": [
+     {
+      "name": "sp_id",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "unique": true,
+       "pattern": "^SP\\d{4}$"
+      }
+     },
+     {
+      "name": "person_id",
+      "type": "integer"
+     },
+     {
+      "name": "name",
+      "type": "string"
+     },
+     {
+      "name": "name_pinyin",
+      "type": "string"
+     },
+     {
+      "name": "dynasty",
+      "type": "string"
+     },
+     {
+      "name": "group_title",
+      "type": "string"
+     },
+     {
+      "name": "sub_title",
+      "type": "string"
+     },
+     {
+      "name": "title",
+      "type": "string"
+     },
+     {
+      "name": "text",
+      "type": "string"
+     },
+     {
+      "name": "source_id",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "pattern": "^S\\d{4}$"
+      }
+     },
+     {
+      "name": "source_title",
+      "type": "string"
+     },
+     {
+      "name": "locator_type",
+      "type": "string",
+      "constraints": {
+       "enum": [
+        "juan",
+        "folio",
+        "page",
+        "entry",
+        "section"
+       ]
+      }
+     },
+     {
+      "name": "locator_value",
+      "type": "string"
+     },
+     {
+      "name": "locator_end",
+      "type": "string"
+     },
+     {
+      "name": "role",
+      "type": "string",
+      "constraints": {
+       "enum": [
+        "primary",
+        "corroborating",
+        "contradicting",
+        "secondary_research",
+        "exclusion_target",
+        "cross_reference"
+       ]
+      }
+     },
+     {
+      "name": "status",
+      "type": "string",
+      "constraints": {
+       "enum": [
+        "accepted",
+        "disputed",
+        "open"
+       ]
+      }
+     },
+     {
+      "name": "qualification",
+      "type": "string",
+      "constraints": {
+       "enum": [
+        "stated",
+        "alt_reading",
+        "traditionally",
+        "doubtful",
+        "circa",
+        "according_to"
+       ]
+      }
+     },
+     {
+      "name": "named_as",
+      "type": "string"
+     },
+     {
+      "name": "accessed",
+      "type": "date"
+     },
+     {
+      "name": "transcription_status",
+      "type": "string",
+      "constraints": {
+       "enum": [
+        "verified",
+        "verified_emended",
+        "needs_proofread"
+       ]
+      }
+     },
+     {
+      "name": "license_basis",
+      "type": "string",
+      "constraints": {
+       "enum": [
+        "public_domain_text",
+        "pd_text_via_modern_edition"
+       ]
+      }
+     },
+     {
+      "name": "include_in_site",
+      "type": "string",
+      "constraints": {
+       "enum": [
+        "0",
+        "1"
+       ]
+      }
+     },
+     {
+      "name": "include_in_dataset",
+      "type": "string",
+      "constraints": {
+       "enum": [
+        "0",
+        "1"
+       ]
+      }
+     },
+     {
+      "name": "note",
+      "type": "string",
+      "maxLength": 60,
+      "description": "≤40 汉字(maxLength 按字符计,含标点 ≤60);定位补充与结论级边界"
+     }
+    ],
+    "primaryKey": [
+     "sp_id"
+    ],
+    "foreignKeys": [
+     {
+      "fields": "source_id",
+      "reference": {
+       "resource": "sources",
+       "fields": "source_id"
+      }
+     }
+    ],
+    "missingValues": [
+     ""
+    ]
+   },
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/",
+     "title": "SheWrote original structured data (LICENSE §4)"
+    },
+    {
+     "name": "other-pd",
+     "title": "historical poem text: public domain (LICENSE §2)"
+    }
+   ]
+  },
+  {
+   "name": "poem_exclusions",
+   "path": "curated/poem_exclusions.csv",
+   "profile": "tabular-data-resource",
+   "format": "csv",
+   "encoding": "utf-8",
+   "dialect": {
+    "lineTerminator": "auto"
+   },
+   "schema": {
+    "fields": [
+     {
+      "name": "pe_id",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "unique": true,
+       "pattern": "^PE\\d{4}$"
+      }
+     },
+     {
+      "name": "person_id",
+      "type": "integer"
+     },
+     {
+      "name": "name",
+      "type": "string"
+     },
+     {
+      "name": "corpus_author",
+      "type": "string"
+     },
+     {
+      "name": "corpus_title",
+      "type": "string"
+     },
+     {
+      "name": "corpus_text_head",
+      "type": "string"
+     },
+     {
+      "name": "corpus_kind",
+      "type": "string",
+      "constraints": {
+       "enum": [
+        "duplicate",
+        "not_in_female_subset"
+       ]
+      }
+     },
+     {
+      "name": "expected_texts",
+      "type": "integer"
+     },
+     {
+      "name": "match_mode",
+      "type": "string",
+      "constraints": {
+       "enum": [
+        "prefix",
+        "exact"
+       ]
+      }
+     },
+     {
+      "name": "exclusion_kind",
+      "type": "string",
+      "constraints": {
+       "enum": [
+        "duplicate",
+        "fiction_character",
+        "misattributed",
+        "attribution_open",
+        "insufficient_evidence",
+        "editorial_note_in_text",
+        "below_threshold",
+        "other"
+       ]
+      }
+     },
+     {
+      "name": "reason",
+      "type": "string",
+      "maxLength": 60,
+      "description": "≤40 汉字(maxLength 按字符计,含标点 ≤60);定位补充与结论级边界"
+     },
+     {
+      "name": "source_id",
+      "type": "string",
+      "constraints": {
+       "pattern": "^S\\d{4}$"
+      }
+     },
+     {
+      "name": "locator_type",
+      "type": "string",
+      "constraints": {
+       "enum": [
+        "juan",
+        "folio",
+        "page",
+        "entry",
+        "section"
+       ]
+      }
+     },
+     {
+      "name": "locator_value",
+      "type": "string"
+     },
+     {
+      "name": "locator_end",
+      "type": "string"
+     },
+     {
+      "name": "role",
+      "type": "string",
+      "constraints": {
+       "enum": [
+        "primary",
+        "corroborating",
+        "contradicting",
+        "secondary_research",
+        "exclusion_target",
+        "cross_reference"
+       ]
+      }
+     },
+     {
+      "name": "status",
+      "type": "string",
+      "constraints": {
+       "enum": [
+        "accepted",
+        "disputed",
+        "open"
+       ]
+      }
+     },
+     {
+      "name": "accessed",
+      "type": "date"
+     },
+     {
+      "name": "note",
+      "type": "string",
+      "maxLength": 60,
+      "description": "≤40 汉字(maxLength 按字符计,含标点 ≤60);定位补充与结论级边界"
+     }
+    ],
+    "primaryKey": [
+     "pe_id"
+    ],
+    "foreignKeys": [
+     {
+      "fields": "source_id",
+      "reference": {
+       "resource": "sources",
+       "fields": "source_id"
+      }
+     }
+    ],
+    "missingValues": [
+     ""
+    ]
+   },
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/",
+     "title": "SheWrote original structured data (LICENSE §4)"
+    }
+   ]
+  },
+  {
+   "name": "field_overrides",
+   "path": "curated/field_overrides.csv",
+   "profile": "tabular-data-resource",
+   "format": "csv",
+   "encoding": "utf-8",
+   "dialect": {
+    "lineTerminator": "auto"
+   },
+   "schema": {
+    "fields": [
+     {
+      "name": "fo_id",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "unique": true,
+       "pattern": "^FO\\d{4}$"
+      }
+     },
+     {
+      "name": "person_id",
+      "type": "integer"
+     },
+     {
+      "name": "field",
+      "type": "string",
+      "constraints": {
+       "enum": [
+        "place",
+        "dynasty",
+        "birth_year",
+        "death_year"
+       ]
+      }
+     },
+     {
+      "name": "value",
+      "type": "string"
+     },
+     {
+      "name": "source_id",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "pattern": "^S\\d{4}$"
+      }
+     },
+     {
+      "name": "locator_type",
+      "type": "string",
+      "constraints": {
+       "enum": [
+        "juan",
+        "folio",
+        "page",
+        "entry",
+        "section"
+       ]
+      }
+     },
+     {
+      "name": "locator_value",
+      "type": "string"
+     },
+     {
+      "name": "locator_end",
+      "type": "string"
+     },
+     {
+      "name": "role",
+      "type": "string",
+      "constraints": {
+       "enum": [
+        "primary",
+        "corroborating",
+        "contradicting",
+        "secondary_research",
+        "exclusion_target",
+        "cross_reference"
+       ]
+      }
+     },
+     {
+      "name": "status",
+      "type": "string",
+      "constraints": {
+       "enum": [
+        "accepted",
+        "disputed",
+        "open"
+       ]
+      }
+     },
+     {
+      "name": "accessed",
+      "type": "date"
+     },
+     {
+      "name": "basis",
+      "type": "string",
+      "maxLength": 60,
+      "description": "≤40 汉字(maxLength 按字符计,含标点 ≤60);定位补充与结论级边界"
+     },
+     {
+      "name": "note",
+      "type": "string",
+      "maxLength": 60,
+      "description": "≤40 汉字(maxLength 按字符计,含标点 ≤60);定位补充与结论级边界"
+     }
+    ],
+    "primaryKey": [
+     "fo_id"
+    ],
+    "foreignKeys": [
+     {
+      "fields": "source_id",
+      "reference": {
+       "resource": "sources",
+       "fields": "source_id"
+      }
+     }
+    ],
+    "missingValues": [
+     ""
+    ]
+   },
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/",
+     "title": "SheWrote original structured data (LICENSE §4)"
+    }
+   ]
+  },
+  {
+   "name": "text_corrections",
+   "path": "curated/text_corrections.csv",
+   "profile": "tabular-data-resource",
+   "format": "csv",
+   "encoding": "utf-8",
+   "dialect": {
+    "lineTerminator": "auto"
+   },
+   "schema": {
+    "fields": [
+     {
+      "name": "tc_id",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "unique": true,
+       "pattern": "^TC\\d{4}$"
+      }
+     },
+     {
+      "name": "person_id",
+      "type": "integer"
+     },
+     {
+      "name": "name",
+      "type": "string"
+     },
+     {
+      "name": "dynasty",
+      "type": "string"
+     },
+     {
+      "name": "poem_title",
+      "type": "string"
+     },
+     {
+      "name": "old",
+      "type": "string"
+     },
+     {
+      "name": "new",
+      "type": "string"
+     },
+     {
+      "name": "source_id",
+      "type": "string",
+      "constraints": {
+       "pattern": "^S\\d{4}$"
+      }
+     },
+     {
+      "name": "locator_type",
+      "type": "string",
+      "constraints": {
+       "enum": [
+        "juan",
+        "folio",
+        "page",
+        "entry",
+        "section"
+       ]
+      }
+     },
+     {
+      "name": "locator_value",
+      "type": "string"
+     },
+     {
+      "name": "locator_end",
+      "type": "string"
+     },
+     {
+      "name": "role",
+      "type": "string",
+      "constraints": {
+       "enum": [
+        "primary",
+        "corroborating",
+        "contradicting",
+        "secondary_research",
+        "exclusion_target",
+        "cross_reference"
+       ]
+      }
+     },
+     {
+      "name": "status",
+      "type": "string",
+      "constraints": {
+       "enum": [
+        "accepted",
+        "disputed",
+        "open"
+       ]
+      }
+     },
+     {
+      "name": "accessed",
+      "type": "date"
+     },
+     {
+      "name": "basis",
+      "type": "string",
+      "maxLength": 60,
+      "description": "≤40 汉字(maxLength 按字符计,含标点 ≤60);定位补充与结论级边界"
+     },
+     {
+      "name": "note",
+      "type": "string",
+      "maxLength": 60,
+      "description": "≤40 汉字(maxLength 按字符计,含标点 ≤60);定位补充与结论级边界"
+     }
+    ],
+    "primaryKey": [
+     "tc_id"
+    ],
+    "foreignKeys": [
+     {
+      "fields": "source_id",
+      "reference": {
+       "resource": "sources",
+       "fields": "source_id"
+      }
+     }
+    ],
+    "missingValues": [
+     ""
+    ]
+   },
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/",
+     "title": "SheWrote original structured data (LICENSE §4)"
+    },
+    {
+     "name": "other-pd",
+     "title": "historical poem text: public domain (LICENSE §2)"
+    }
+   ]
+  },
+  {
+   "name": "curated_poems",
+   "path": "curated/curated_poems.csv",
+   "profile": "tabular-data-resource",
+   "format": "csv",
+   "encoding": "utf-8",
+   "dialect": {
+    "lineTerminator": "auto"
+   },
+   "schema": {
+    "fields": [
+     {
+      "name": "cp_id",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "unique": true,
+       "pattern": "^CP\\d{4}$"
+      }
+     },
+     {
+      "name": "person_id",
+      "type": "integer"
+     },
+     {
+      "name": "name",
+      "type": "string"
+     },
+     {
+      "name": "name_pinyin",
+      "type": "string"
+     },
+     {
+      "name": "dynasty",
+      "type": "string"
+     },
+     {
+      "name": "layer",
+      "type": "string",
+      "constraints": {
+       "enum": [
+        "A",
+        "B"
+       ]
+      }
+     },
+     {
+      "name": "corpus_author",
+      "type": "string"
+     },
+     {
+      "name": "corpus_title",
+      "type": "string"
+     },
+     {
+      "name": "source_id",
+      "type": "string",
+      "constraints": {
+       "pattern": "^S\\d{4}$"
+      }
+     },
+     {
+      "name": "locator_type",
+      "type": "string",
+      "constraints": {
+       "enum": [
+        "juan",
+        "folio",
+        "page",
+        "entry",
+        "section"
+       ]
+      }
+     },
+     {
+      "name": "locator_value",
+      "type": "string"
+     },
+     {
+      "name": "locator_end",
+      "type": "string"
+     },
+     {
+      "name": "role",
+      "type": "string",
+      "constraints": {
+       "enum": [
+        "primary",
+        "corroborating",
+        "contradicting",
+        "secondary_research",
+        "exclusion_target",
+        "cross_reference"
+       ]
+      }
+     },
+     {
+      "name": "status",
+      "type": "string",
+      "constraints": {
+       "enum": [
+        "accepted",
+        "disputed",
+        "open"
+       ]
+      }
+     },
+     {
+      "name": "qualification",
+      "type": "string",
+      "constraints": {
+       "enum": [
+        "stated",
+        "alt_reading",
+        "traditionally",
+        "doubtful",
+        "circa",
+        "according_to"
+       ]
+      }
+     },
+     {
+      "name": "named_as",
+      "type": "string"
+     },
+     {
+      "name": "accessed",
+      "type": "date"
+     },
+     {
+      "name": "note",
+      "type": "string",
+      "maxLength": 60,
+      "description": "≤40 汉字(maxLength 按字符计,含标点 ≤60);定位补充与结论级边界"
+     }
+    ],
+    "primaryKey": [
+     "cp_id"
+    ],
+    "foreignKeys": [
+     {
+      "fields": "source_id",
+      "reference": {
+       "resource": "sources",
+       "fields": "source_id"
+      }
+     }
+    ],
+    "missingValues": [
+     ""
+    ]
+   },
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/",
+     "title": "SheWrote original structured data (LICENSE §4)"
+    }
+   ]
+  },
+  {
+   "name": "overrides",
+   "path": "curated/overrides.csv",
+   "profile": "tabular-data-resource",
+   "format": "csv",
+   "encoding": "utf-8",
+   "dialect": {
+    "lineTerminator": "auto"
+   },
+   "schema": {
+    "fields": [
+     {
+      "name": "ov_id",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "unique": true,
+       "pattern": "^OV\\d{4}$"
+      }
+     },
+     {
+      "name": "type",
+      "type": "string",
+      "constraints": {
+       "enum": [
+        "gender",
+        "identity"
+       ]
+      }
+     },
+     {
+      "name": "author_key",
+      "type": "string"
+     },
+     {
+      "name": "person_id",
+      "type": "integer"
+     },
+     {
+      "name": "female",
+      "type": "string",
+      "constraints": {
+       "enum": [
+        "1"
+       ]
+      }
+     },
+     {
+      "name": "source_id",
+      "type": "string",
+      "constraints": {
+       "pattern": "^S\\d{4}$"
+      }
+     },
+     {
+      "name": "locator_type",
+      "type": "string",
+      "constraints": {
+       "enum": [
+        "juan",
+        "folio",
+        "page",
+        "entry",
+        "section"
+       ]
+      }
+     },
+     {
+      "name": "locator_value",
+      "type": "string"
+     },
+     {
+      "name": "locator_end",
+      "type": "string"
+     },
+     {
+      "name": "role",
+      "type": "string",
+      "constraints": {
+       "enum": [
+        "primary",
+        "corroborating",
+        "contradicting",
+        "secondary_research",
+        "exclusion_target",
+        "cross_reference"
+       ]
+      }
+     },
+     {
+      "name": "status",
+      "type": "string",
+      "constraints": {
+       "enum": [
+        "accepted",
+        "disputed",
+        "open"
+       ]
+      }
+     },
+     {
+      "name": "accessed",
+      "type": "date"
+     },
+     {
+      "name": "note",
+      "type": "string",
+      "maxLength": 60,
+      "description": "≤40 汉字(maxLength 按字符计,含标点 ≤60);定位补充与结论级边界"
+     }
+    ],
+    "primaryKey": [
+     "ov_id"
+    ],
+    "foreignKeys": [
+     {
+      "fields": "source_id",
+      "reference": {
+       "resource": "sources",
+       "fields": "source_id"
+      }
+     }
+    ],
+    "missingValues": [
+     ""
+    ]
+   },
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/",
+     "title": "SheWrote original structured data (LICENSE §4)"
+    }
+   ]
+  },
+  {
+   "name": "aliases",
+   "path": "curated/aliases.csv",
+   "profile": "tabular-data-resource",
+   "format": "csv",
+   "encoding": "utf-8",
+   "dialect": {
+    "lineTerminator": "auto"
+   },
+   "schema": {
+    "fields": [
+     {
+      "name": "al_id",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "unique": true,
+       "pattern": "^AL\\d{4}$"
+      }
+     },
+     {
+      "name": "alias",
+      "type": "string"
+     },
+     {
+      "name": "person_id",
+      "type": "integer"
+     },
+     {
+      "name": "kind",
+      "type": "string",
+      "constraints": {
+       "enum": [
+        "signature",
+        "search",
+        "display",
+        "feature"
+       ]
+      }
+     },
+     {
+      "name": "pinyin",
+      "type": "string"
+     },
+     {
+      "name": "source_id",
+      "type": "string",
+      "constraints": {
+       "pattern": "^S\\d{4}$"
+      }
+     },
+     {
+      "name": "locator_type",
+      "type": "string",
+      "constraints": {
+       "enum": [
+        "juan",
+        "folio",
+        "page",
+        "entry",
+        "section"
+       ]
+      }
+     },
+     {
+      "name": "locator_value",
+      "type": "string"
+     },
+     {
+      "name": "locator_end",
+      "type": "string"
+     },
+     {
+      "name": "role",
+      "type": "string",
+      "constraints": {
+       "enum": [
+        "primary",
+        "corroborating",
+        "contradicting",
+        "secondary_research",
+        "exclusion_target",
+        "cross_reference"
+       ]
+      }
+     },
+     {
+      "name": "status",
+      "type": "string",
+      "constraints": {
+       "enum": [
+        "accepted",
+        "disputed",
+        "open"
+       ]
+      }
+     },
+     {
+      "name": "accessed",
+      "type": "date"
+     },
+     {
+      "name": "note",
+      "type": "string",
+      "maxLength": 60,
+      "description": "≤40 汉字(maxLength 按字符计,含标点 ≤60);定位补充与结论级边界"
+     }
+    ],
+    "primaryKey": [
+     "al_id"
+    ],
+    "foreignKeys": [
+     {
+      "fields": "source_id",
+      "reference": {
+       "resource": "sources",
+       "fields": "source_id"
+      }
+     }
+    ],
+    "missingValues": [
+     ""
+    ]
+   },
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/",
+     "title": "SheWrote original structured data (LICENSE §4)"
+    }
+   ]
+  },
+  {
+   "name": "absent_works",
+   "path": "curated/absent_works.csv",
+   "profile": "tabular-data-resource",
+   "format": "csv",
+   "encoding": "utf-8",
+   "dialect": {
+    "lineTerminator": "auto"
+   },
+   "schema": {
+    "fields": [
+     {
+      "name": "id",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "unique": true
+      }
+     },
+     {
+      "name": "name",
+      "type": "string"
+     },
+     {
+      "name": "name_pinyin",
+      "type": "string"
+     },
+     {
+      "name": "dynasty",
+      "type": "string"
+     },
+     {
+      "name": "cbdb_id",
+      "type": "integer"
+     },
+     {
+      "name": "attribution",
+      "type": "string"
+     },
+     {
+      "name": "works",
+      "type": "string"
+     },
+     {
+      "name": "absence_reason",
+      "type": "string",
+      "maxLength": 160
+     },
+     {
+      "name": "sources",
+      "type": "string"
+     },
+     {
+      "name": "proposers_note",
+      "type": "string",
+      "maxLength": 160
+     }
+    ],
+    "primaryKey": [
+     "id"
+    ],
+    "foreignKeys": [],
+    "missingValues": [
+     ""
+    ]
+   },
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/",
+     "title": "SheWrote original structured data (LICENSE §4)"
+    }
+   ]
+  }
+ ]
+}

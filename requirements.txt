@@ -1,0 +1,2 @@
+# core pipeline
+OpenCC==1.4.0

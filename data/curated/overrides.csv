@@ -1,0 +1,55 @@
+ov_id,type,author_key,person_id,female,source_id,locator_type,locator_value,locator_end,role,status,accessed,note
+OV0001,gender,,521382,1,S0138,,,,corroborating,accepted,,"CBDB 性别字段空,据《蕙风词话》等补女"
+OV0002,identity,贺双卿,56149,,S0139,,,,primary,accepted,,"CBDB 56149 与 567224 疑同人重复,从有编年者"
+OV0003,identity,刘采春,92643,,,,,,,accepted,,"CBDB 92643 与 449801 系繁简重复档,从标性别者"
+OV0004,identity,黄崇嘏,94446,,,,,,,accepted,,"CBDB 三同名档性别记载相异,94446 记女"
+OV0005,identity,黎瑜娘,566256,,S0041,,,,corroborating,accepted,2026-08-10,CBDB 566256 籍琼山相合;同名 122738/566257 非其人;溟南点校本对校
+OV0006,identity,冯银,566162,,S0041,,,,corroborating,accepted,2026-08-10,CBDB 566162 字汝白、籍琼山相合;同名两档系男性
+OV0007,identity,叶纨纨,56134,,,,,,,accepted,,CBDB 56134 女、午梦堂亲属链合;同名 565879 系男性
+OV0008,identity,吴藻,54620,,,,,,,accepted,,CBDB 同名记录中唯 54620 为女性清人
+OV0009,identity,熊琏,55442,,,,,,,accepted,,CBDB 同名记录中唯 55442 为女性清人
+OV0010,identity,张乔,566553,,,,,,,accepted,,CBDB 566553 明·广州府;唐代同名张乔为另一人
+OV0011,identity,徐灿,54845,,,,,,,accepted,,CBDB 同名记录中唯 54845 为女性清人
+OV0012,identity,杨芸,54567,,,,,,,accepted,,CBDB 同名记录中唯 54567 为女性清人
+OV0013,identity,邓瑜,55921,,,,,,,accepted,,CBDB 同名记录中唯 55921 为女性清人
+OV0014,identity,顾翎,54589,,,,,,,accepted,,CBDB 同名记录中唯 54589 为女性清人
+OV0015,identity,江瑛,54938,,,,,,,accepted,,CBDB 同名记录中唯 54938 为女性清人
+OV0016,identity,孙云鹤,55335,,,,,,,accepted,,CBDB 同名记录中唯 55335 为女性清人
+OV0017,identity,吴茝,54855,,,,,,,accepted,,CBDB 同名记录中唯 54855 为女性清人
+OV0018,identity,陆珊,54644,,,,,,,accepted,,CBDB 同名记录中唯 54644 为女性清人
+OV0019,identity,晁采,94253,,,,,,,accepted,,"CBDB 两同名档,94253 记女"
+OV0020,gender,张玉娘,106978,1,,,,,,accepted,,"CBDB 记男;籍贯松阳、别名若琼一贞居士指向女诗人,订正"
+OV0021,identity,张玉娘,106978,,,,,,,accepted,,"CBDB 47048 与 106978 疑同人重复,从元代档 106978"
+OV0022,gender,孙道绚,48658,1,,,,,,accepted,,"CBDB 记男;KIN 记为黄铢之母,订正为女"
+OV0023,identity,冯小青,566167,,S0180,,,,secondary_research,disputed,,"CBDB 两明代女档,566167 籍扬州相合;其人其诗真伪有争,标「传为其作」"
+OV0024,identity,朱桂英,120902,,S0006,section,闰集第四,,primary,accepted,,CBDB 120902 别名养诚道人、夫陈洪范相合;566617 疑同人重复
+OV0025,identity,朱斗儿,122406,,S0006,section,闰集第四,,primary,accepted,,"CBDB 122406;566605 别名同,疑同人重复"
+OV0026,identity,谢五娘,566493,,S0006,section,闰集第四,,primary,accepted,,CBDB 566493 籍潮州相合;122631 是否同人未坐实
+OV0027,identity,周青霞,566596,,S0006,section,闰集第四,,primary,accepted,,CBDB 566596 籍杭州相合;122478 是否同人未坐实
+OV0028,identity,侯承恩,56074,,S0011,juan,八,,primary,accepted,,CBDB 56074 字号孝仪、思谷相合;亲属字段存疑
+OV0029,identity,夏云英,566471,,S0006,section,闰集第四,,primary,accepted,,CBDB 566471 籍莒州相合;122830 是否同人未判
+OV0030,gender,,51708,1,,,,,,accepted,,"CBDB 记男;KIN 记章文虎妻,订正为女;作品未取书影"
+OV0031,gender,周映清,69531,1,S0136,juan,三十三,,primary,accepted,,"CBDB 记男;该书作「适叶佩荪,赠夫人」,订正为女"
+OV0032,gender,萧道管,88453,1,S0147,juan,十,,secondary_research,accepted,,"CBDB 记男;该书作「陈衍室」,订正为女;非书影"
+OV0033,gender,锁瑞芝,89883,1,S0053,,,,primary,accepted,,"CBDB 记男;该书作「吴兆麟室,旌表孝妇」,订正为女"
+OV0034,gender,张逸藻,80857,1,S0147,juan,十,,secondary_research,accepted,,"CBDB 记男;该书作「章□室」,订正为女;非书影"
+OV0035,gender,韩希孟,52533,1,S0028,,,,primary,accepted,,"CBDB 记男;该书收其诗,《列女传》等著录,订正为女;「其二」待书证"
+OV0036,gender,顾媚,86216,1,S0134,juan,七,,primary,accepted,,"CBDB 记男;该书作「金陵妓,善撇兰」,订正为女"
+OV0037,gender,蔡婉罗,91039,1,S0147,juan,二,,secondary_research,accepted,,"CBDB 记男;该书作「汪梅坡室」,订正为女;非书影"
+OV0038,gender,邹佩兰,79070,1,S0092,section,卷端·序,,primary,accepted,,"CBDB 记男;别集卷端及华蘅芳序称「吾妻」,订正为女"
+OV0039,gender,钱令芬,86488,1,S0188,,,,primary,accepted,,"CBDB 记男;该书作「戴燮元室」并附戴跋,订正为女"
+OV0040,gender,徐月英,94284,1,S0001,section,妓女,,primary,accepted,,"CBDB 记男;《全唐诗》妓女类及《唐诗纪事》,订正为女"
+OV0041,identity,崔仲容,94515,,S0001,section,無考女子,,primary,accepted,,CBDB 94515、154189 皆无可对锚点;94515 出女性著作库;是否同人未坐实
+OV0042,identity,窦梁宾,94886,,S0001,section,無考女子,,primary,accepted,,CBDB 94886 籍汴州相合;447328 是否同人不作结论
+OV0043,gender,窦梁宾,94886,1,S0001,section,無考女子,,primary,accepted,,"CBDB 记男;小传「盧東表侍兒」,订正为女"
+OV0044,identity,鲍君徽,94859,,S0001,,,,primary,accepted,,CBDB 94859 字文姬、父鲍徵君两锚相合;447133 无锚点
+OV0045,identity,裴羽仙,94931,,S0001,section,無考女子,,primary,accepted,2026-08-22,CBDB 94931 有夫关系相合;446155 无锚点
+OV0046,identity,刘云,92606,,S0001,section,無考女子,,primary,accepted,2026-08-22,"CBDB 唐代两同名档,92606 记女"
+OV0047,identity,薛琼,135233,,S0001,section,無考女子,,primary,accepted,2026-08-22,CBDB 135233 记女、唐;与 95074 薛瓊瓊是否同人不作结论
+OV0048,identity,卓英英,93735,,S0001,section,女仙,,primary,accepted,2026-08-30,CBDB 93735 籍成都相合;446628 不作结论
+OV0049,identity,眉娘,118654,,S0001,section,女仙,,primary,accepted,2026-08-30,"CBDB 118654;450075 别名逍遥大师相合,是否同人未判"
+OV0050,identity,张学圣,55510,,S0022,juan,十二,,primary,accepted,2026-09-02,CBDB 55510 父张佚、夫于廷机双锚合;《晓景》从署名
+OV0051,identity,张学贤,55514,,S0022,juan,十二,,primary,accepted,2026-09-02,CBDB 55514 父张佚合;夫名各书异写
+OV0052,identity,熊叶飞,95302,,S0007,juan,九十七,,primary,accepted,2026-09-02,CBDB 95302 父熊兆祥、妹瑶飞双锚合;朝代明清存异说
+OV0053,identity,熊湄,121245,,S0030,juan,三十一,,primary,accepted,2026-09-02,CBDB 121245 字碧沧、夫许烂石合
+OV0054,identity,冯娴,55167,,S0008,juan,一,,primary,accepted,,CBDB 55167 父冯仲虞、夫钱廷枚双锚合;567047 疑重

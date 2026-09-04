@@ -1,0 +1,247 @@
+ps_id,person_id,claim,source_id,locator_type,locator_value,locator_end,role,main,status,qualification,named_as,accessed,note
+PS0001,90000008,bio,S0096,juan,六,,primary,1,accepted,stated,许小韫,,卷六列传·列女;点校本页490
+PS0002,90000008,works_extent,S0096,juan,八,,primary,1,accepted,stated,,,艺文志诗二十三首;点校本页715–716、729–731
+PS0003,90000008,dates,S0096,juan,六,,primary,,open,stated,,,"县志只记岁数(二十归/二十七寡/四十七卒),不著确年"
+PS0004,90000008,works_extent,S0041,section,定安古诗第三册,,cross_reference,,accepted,stated,,,"收「许小韫柏香山馆诗」同组诗,系自县志艺文志再辑"
+PS0005,90000008,identity,S0096,juan,六,,primary,,accepted,stated,,,
+PS0006,90000009,works_extent,S0082,section,,,primary,1,open,according_to,,,"光绪九年刻本,传本未见;14 首据王德明专著引录"
+PS0007,90000009,bio,S0151,section,专节,,secondary_research,,accepted,stated,,,
+PS0008,90000009,dates,S0151,section,专节,,secondary_research,,open,stated,,,生 1796 据王德明专著;卒年无据
+PS0009,90000009,identity,S0151,section,专节,,secondary_research,,accepted,stated,,,CBDB 同名 569852 系江宁府另一人
+PS0010,90000011,works_extent,S0106,juan,八十四,,primary,1,accepted,stated,,,突厥传载《书屏风诗》
+PS0011,90000011,dates,S0106,juan,八十四,,primary,,disputed,stated,,,卒年史载开皇十三年、十七年两说
+PS0012,90000011,identity,S0106,juan,八十四,,primary,,accepted,stated,,,勿与唐千金公主(CBDB 512523)相混
+PS0013,134757,works_extent,S0034,section,杂曲歌辞,,primary,1,accepted,traditionally,,,《杨白花歌辞》系乐府歌辞、带轶闻性质
+PS0014,134757,works_extent,S0104,section,,,corroborating,,accepted,traditionally,,,载《杨白花歌辞》本事
+PS0015,134757,works_extent,S0100,section,,,corroborating,,accepted,traditionally,,,载《杨白花歌辞》本事
+PS0016,134757,identity,S0104,section,,,primary,,accepted,stated,胡承华,,CBDB 134757 条目名胡承华;史籍作承华世妇、充华嫔
+PS0017,566828,works_extent,S0005,juan,五十一,,primary,1,accepted,stated,陈莹英,,「闺秀」
+PS0018,566828,identity,S0005,juan,五十一,,primary,,accepted,stated,,,CBDB 566828 别名端文相合
+PS0019,78160,bio,S0129,juan,五十三,,primary,1,accepted,stated,筠,,
+PS0020,78160,identity,S0129,juan,五十三,,primary,,accepted,stated,,,"CBDB 78160 性别记男,据夫李贻德 77736、父 121886 亲属链与小传订正为女"
+PS0021,78160,dates,S0149,entry,,,secondary_research,,accepted,stated,,,1783–1808
+PS0022,78160,works_extent,S0129,juan,五十三,,primary,1,accepted,stated,,,七首
+PS0023,78160,works_extent,S0039,section,,,primary,,accepted,stated,,,一首;夫辑遗稿
+PS0024,121796,bio,S0084,section,集前诸序、自叙,,primary,1,accepted,stated,,,
+PS0025,121796,bio,S0133,section,,,corroborating,,accepted,stated,,,《个山遗集》所附
+PS0026,121796,identity,S0084,section,,,primary,,accepted,stated,,,"CBDB 121796 劉淑,别名個山人;75275 系同名异人重复档,不链"
+PS0027,121796,works_extent,S0084,section,卷一、四、五,,primary,1,accepted,stated,,,七首
+PS0028,121796,works_extent,S0084,section,總目,,primary,,open,stated,,,"六卷;诗数以集前總目为准,待核"
+PS0029,90000013,bio,S0031,juan,三十四,,primary,1,accepted,stated,张烈女,,本传记「自为诗哭之」
+PS0030,90000013,works_extent,S0031,juan,三十四,,primary,1,accepted,stated,,,《哭夫》一首
+PS0031,90000013,dates,S0031,juan,三十四,,primary,,open,circa,,,约明嘉靖至隆庆间
+PS0032,90000013,identity,S0031,juan,三十四,,primary,,accepted,stated,,,父张组、未婚夫刘伯春俟考
+PS0033,90000025,bio,S0025,juan,十二,,primary,1,accepted,stated,曹寿奴,,印页128
+PS0034,90000025,dynasty,S0025,juan,十二,,primary,,disputed,stated,,,"小传「崇祯间」;CBDB 55208 作清,本站从原书作明"
+PS0035,90000025,identity,S0025,juan,十二,,primary,,accepted,stated,,,CBDB 55208 别名山姑与小字锚合
+PS0036,90000025,works_extent,S0025,juan,十二,,primary,1,open,stated,,,一首;别集与其余存诗待查
+PS0037,90000027,works_extent,S0004,section,正文叶十八起,,primary,1,accepted,stated,大埔范蒥淑荑香,,"现收五十一首,余篇待续核"
+PS0038,90000027,bio,S0004,section,序跋,,primary,,accepted,stated,,,
+PS0039,90000027,works_extent,S0002,section,,,cross_reference,,open,stated,,,重刊本校勘所据;本站未逐首核对
+PS0040,90000027,dates,S0004,section,,,primary,,open,stated,,,"生卒、字、身份诸说未见一手,不著录"
+PS0041,90000027,identity,S0004,section,,,primary,,accepted,stated,,,
+PS0042,118785,bio,S0015,juan,八十六,,primary,1,accepted,stated,妙端,,
+PS0043,118785,works_extent,S0015,juan,八十六,,primary,1,accepted,stated,,,四首
+PS0044,118785,bio,S0116,juan,三十七,,corroborating,,accepted,according_to,,,转引《檇李诗系》
+PS0045,118785,works_extent,S0032,juan,八,,cross_reference,,accepted,stated,,,"同收三首,用作对校本"
+PS0046,118785,identity,S0015,juan,八十六,,primary,,accepted,stated,,,CBDB 118785 父朱祚 118786、夫周济 118787 双锚合
+PS0047,118785,dates,S0015,juan,八十六,,primary,,open,stated,,,"生卒年通行说未见一手,不著录"
+PS0048,54192,bio,S0097,juan,之七,,primary,1,accepted,stated,賀氏名桂,,
+PS0049,54192,works_extent,S0097,juan,之七,,primary,1,accepted,stated,,,诗九首、词三首;该栏全部
+PS0050,54192,dynasty,S0097,juan,之七,,primary,,disputed,stated,,,原书「才女」栏标目作明;CBDB 54192 作清;本站从原书
+PS0051,54192,identity,S0097,juan,之七,,primary,,accepted,stated,,,CBDB 54192 字号与父賀士昌 54193、夫龍有珠 54194 双锚合
+PS0052,54192,works_extent,S0097,juan,之七,,primary,,open,stated,,,别集《竹隐楼诗草》未见;小传另记自序一篇不作诗收
+PS0053,90000032,works_extent,S0003,juan,五,,primary,1,accepted,stated,,,词一首
+PS0054,90000032,bio,S0003,juan,一百七,,primary,,accepted,stated,舒氏,,"词人姓氏「闺媛」小传:武弁女,适枢密王岩叟弟齐叟"
+PS0055,90000032,bio,S0003,juan,一百七,,primary,,disputed,alt_reading,,,"夫名本书作王齐叟,今人选本作王彦龄,未判"
+PS0056,90000032,identity,S0003,juan,一百七,,primary,,accepted,stated,,,
+PS0057,90535,works_extent,S0007,juan,九十七,,primary,1,accepted,stated,謝方端,2026-08-19,"「闺媛」;二十七首,该书所收全部"
+PS0058,90535,bio,S0007,juan,九十七,,primary,,accepted,stated,,,
+PS0059,90535,identity,S0007,juan,九十七,,primary,,accepted,stated,,,CBDB 90535 籍贯、父谢仲壎 69618、子刘世馨 69628 三锚合
+PS0060,90535,dates,S0149,entry,,,secondary_research,,open,stated,,,"CBDB 记 1724/1813 系二手,本书不著录,不写入"
+PS0061,90535,dynasty,S0007,juan,九十七,,primary,,accepted,according_to,,,朝代据该书收录范围间接推定
+PS0062,90535,works_extent,S0007,juan,九十七,,primary,,open,stated,,,别集《小楼吟稿》未见
+PS0063,90000036,works_extent,S0007,juan,九十七,,primary,1,accepted,stated,梁文嫺,2026-08-19,"「闺媛」;五首,该书所收全部"
+PS0064,90000036,bio,S0007,juan,九十七,,primary,,accepted,stated,,,生卒家世本书不著录
+PS0065,90000036,identity,S0007,juan,九十七,,primary,,accepted,stated,,,
+PS0066,90000045,works_extent,S0086,folio,21a,41b,primary,1,accepted,stated,,2026-08-23,"二卷诗余一卷,清抄本;本版只收两题五首,余待补"
+PS0067,90000045,bio,S0120,juan,十一,,corroborating,,accepted,stated,張蘭芬聲琇,,
+PS0068,90000045,bio,S0157,page,531,,secondary_research,,accepted,stated,,,著录
+PS0069,90000045,works_extent,S0080,section,,,cross_reference,,accepted,stated,,,收其诗十余首
+PS0070,90000045,identity,S0086,section,,,primary,,open,stated,,,"CBDB 569534「張聲繡」名籍不合、无亲属锚,是否同人待核"
+PS0071,55439,works_extent,S0017,juan,五,,primary,1,accepted,stated,趙慈,2026-08-23,卷五叶7b–8a;一首
+PS0072,55439,bio,S0017,juan,五,,primary,,accepted,stated,,,
+PS0073,55439,identity,S0017,juan,五,,primary,,accepted,stated,,,CBDB 55439 父赵执信 35188、夫朱崇善 55441 两锚合
+PS0074,55439,works_extent,S0017,juan,五,,primary,,open,stated,,,"另说所列《杂兴》等四首及《断肠诗集》无一手,未收"
+PS0075,54527,works_extent,S0017,juan,十六,,primary,1,accepted,stated,,2026-08-24,"卷十六叶15b–18a;七首,底本"
+PS0076,54527,works_extent,S0085,section,第六册,,corroborating,,accepted,stated,朱恭人鎮,,对校本;七题正文相合
+PS0077,54527,bio,S0085,section,第六册,,primary,,accepted,stated,,,
+PS0078,54527,identity,S0085,section,第六册,,primary,,accepted,stated,,,CBDB 54527 夫况祥麟 54528、子况澍 54532、况澄 54533 三锚合
+PS0079,54527,dates,S0017,juan,十六,,primary,,open,stated,,,"CBDB 作 1770–1850、MQWW 作嘉庆前后,两说未互证,两本小传均未载,不著录"
+PS0080,69865,works_extent,S0005,juan,五十三,,primary,1,accepted,stated,陸小姑,2026-08-25,「闺秀」页一至八;三十首
+PS0081,69865,bio,S0005,juan,五十三,,primary,,accepted,stated,,,
+PS0082,69865,identity,S0005,juan,五十三,,primary,,open,stated,,,CBDB 69865 正名相合、室名相合;集名末二字异;夫家籍贯无从交叉
+PS0083,90000046,works_extent,S0005,juan,五十三,,primary,1,accepted,stated,秦鳳簫,2026-08-25,「闺秀」页八至十三;十五首
+PS0084,90000046,bio,S0005,juan,五十三,,primary,,accepted,stated,,,
+PS0085,90000046,identity,S0005,juan,五十三,,primary,,open,stated,,,"CBDB 568093 字号集名相合而籍贯不合(成都/临桂),仅见《闺海吟》,是否同人待核"
+PS0086,56631,bio,S0006,section,闰集第四,,primary,1,accepted,stated,林娙,2026-08-26,
+PS0087,56631,works_extent,S0006,section,闰集第四,,primary,1,accepted,stated,,,五首
+PS0088,56631,identity,S0006,section,闰集第四,,primary,,accepted,stated,,,"CBDB 56631 王美君:夫林章 56626、女林玉衡 56625 链合;134849 王娙系同一人拆为两条,不并"
+PS0089,56631,dynasty,S0006,section,闰集第四,,primary,,disputed,stated,,,CBDB 两档作清;本站从原书作明
+PS0090,56631,name,S0006,section,闰集第四,,primary,,accepted,stated,,,"展示名「林娙」为书之原题,本姓王氏入别名"
+PS0091,90000047,bio,S0006,section,闰集第四,,primary,1,accepted,stated,崔嫣然,2026-08-26,
+PS0092,90000047,works_extent,S0006,section,闰集第四,,primary,1,accepted,stated,,,四首
+PS0093,90000047,identity,S0006,section,闰集第四,,primary,,accepted,stated,,,证据链闭合于本条
+PS0094,90000047,dates,S0006,section,闰集第四,,primary,,accepted,circa,,,断代据同时人程嘉燧(1565–1643)
+PS0095,121066,works_extent,S0006,section,闰集第四,,primary,1,accepted,stated,朔朝霞,2026-08-26,"只录《送人》一首,不系小传"
+PS0096,121066,identity,S0006,section,闰集第四,,primary,,accepted,stated,,,"CBDB 121066 正名相合,别名曙光、胡朝霞"
+PS0097,121066,bio,S0006,section,闰集第四,,primary,,open,stated,,,"事迹仅见此条,他书待查"
+PS0098,122828,bio,S0015,juan,九十三,,primary,1,accepted,stated,行徹,2026-08-31,「女冠尼」
+PS0099,122828,works_extent,S0015,juan,九十三,,primary,1,accepted,stated,,,一首
+PS0100,122828,identity,S0015,juan,九十三,,primary,,accepted,stated,,,CBDB 122828 别名继总、父刘善长 122829 合;各来源是否独立未证
+PS0101,122828,dynasty,S0015,juan,九十三,,primary,,open,according_to,,,依该书收录范围暂系明;CBDB 作未详
+PS0102,122828,place,S0015,juan,九十三,,primary,,accepted,stated,,,衡州据小传
+PS0103,90000059,bio,S0013,juan,八十五,,primary,1,accepted,stated,盛善才,2026-09-01,「名媛一」
+PS0104,90000059,works_extent,S0013,juan,八十五,,primary,1,accepted,stated,,,三首
+PS0105,90000059,identity,S0013,juan,八十五,,primary,,open,stated,,,"CBDB 566383 朝代籍贯相容,无字号亲属生卒可交叉,仅见《闺海吟》,是否同人待核"
+PS0106,90000059,dynasty,S0013,juan,八十五,,primary,,accepted,according_to,,,据卷内编次「以下明」段
+PS0107,90000058,bio,S0013,juan,八十五,,primary,1,accepted,stated,李氏,2026-09-01,「名媛一」
+PS0108,90000058,identity,S0013,juan,八十五,,primary,,accepted,stated,,,"「李氏」通名;其夫盛珏 CBDB 239438 系宁波卫正统进士,非一人"
+PS0109,90000058,dynasty,S0013,juan,八十五,,primary,,accepted,according_to,,,据卷内编次「以下明」段;该书未直接标其为明人
+PS0110,90000058,works_extent,S0013,juan,八十五,,primary,1,accepted,stated,,,二首(哀诗/誓章)据该书补录
+PS0111,56709,bio,S0008,juan,一,,primary,1,accepted,stated,馮儀,2026-09-02,第九至一〇页
+PS0112,56709,identity,S0008,juan,一,,primary,,accepted,stated,,,CBDB 56709 夫陈师锡 56710 合;同名二档皆宋代男性
+PS0113,56709,works_extent,S0008,juan,一,,primary,1,accepted,stated,,,"《登晴川阁》一首,据该书补录"
+PS0114,55139,bio,S0008,juan,一,,primary,1,accepted,stated,童鳳,2026-09-02,第一至二页
+PS0115,55139,bio,S0046,section,,,corroborating,,accepted,according_to,,,校补所引李锡麟按语
+PS0116,55139,identity,S0008,juan,一,,primary,,accepted,stated,,,CBDB 55139 别名稚箫合;上游署「童凤诏」者系另一人
+PS0117,55139,works_extent,S0008,juan,一,,primary,1,accepted,stated,,,四首据该书补录
+PS0118,90000060,bio,S0008,juan,一,,primary,1,accepted,stated,馮氏,2026-09-02,第八页
+PS0119,90000060,bio,S0128,section,,,corroborating,,accepted,according_to,,,"校补所引王士禛语「其子睦度妻馮氏,詩甚清婉」"
+PS0120,90000060,identity,S0008,juan,一,,primary,,accepted,stated,,,「冯氏」通名
+PS0121,90000060,dynasty,S0008,juan,一,,primary,,accepted,according_to,,,"推定明末清初,归清;未见直接纪年"
+PS0122,90000060,works_extent,S0008,juan,一,,primary,1,accepted,stated,,,《春日即事》据该书补录
+PS0123,567060,works_extent,S0012,juan,一百六十二,,primary,1,accepted,stated,馮愛珠,2026-09-02,「名媛」;《夏烈妇》一首
+PS0124,567060,works_extent,S0008,juan,一,,corroborating,,accepted,stated,,,第一〇页同收
+PS0125,567060,identity,S0012,juan,一百六十二,,primary,,open,stated,,,"CBDB 567060 正名、字、籍贯三项合;唯一来源《闺海吟》、无亲属;95283 疑重,待议"
+PS0126,73620,works_extent,S0024,juan,五十六,,primary,1,accepted,stated,馮履端,2026-09-02,《南湖别业呈夫子》一首
+PS0127,73620,works_extent,S0012,juan,一百六十二,,corroborating,,accepted,stated,,,「名媛」收同首
+PS0128,73620,bio,S0008,juan,一,,corroborating,,accepted,stated,,,第一〇页小传及【辑补】引其夫丁岵瞻《元配正则小传》
+PS0129,73620,identity,S0024,juan,五十六,,primary,,accepted,stated,,,"CBDB 73620 字、籍贯南汇、妹冯履莹 73618 链合;该档无配偶记载,诸书记丁岵瞻室,不据以改"
+PS0130,73620,dates,S0024,juan,五十六,,primary,,accepted,according_to,,,1703–1732 据 CBDB
+PS0131,73618,works_extent,S0024,juan,五十六,,primary,1,accepted,stated,馮履瑩,2026-09-02,《和大姊咏草原韵》一首
+PS0132,73618,works_extent,S0012,juan,一百六十二,,corroborating,,accepted,alt_reading,,,"收同首,题作「和大姨咏草原韵」;字作守璞"
+PS0133,73618,identity,S0024,juan,五十六,,primary,,accepted,stated,,,CBDB 73618 字、籍贯、姊冯履端 73620、夫丁岵瞻 95428 四项合
+PS0134,73618,dates,S0024,juan,五十六,,primary,,accepted,according_to,,,1709–1734 据 CBDB
+PS0135,90000001,works_extent,S0050,,,,primary,1,accepted,stated,,,词三阕;《卜算子》两版并存
+PS0136,90000001,bio,S0142,section,台妓严蕊,,primary,,accepted,stated,,,"字幼芳,台州营妓"
+PS0137,90000001,identity,S0142,section,台妓严蕊,,primary,,accepted,stated,,,CBDB 54805 严蕊珠系清代另一人
+PS0138,90000002,works_extent,S0107,section,皇后纪下,,primary,1,accepted,stated,,,《起舞歌》一首
+PS0139,90000002,bio,S0107,section,皇后纪下,,primary,,accepted,stated,,,"弘农王刘辩妻,后拜弘农王妃"
+PS0140,90000002,identity,S0107,section,皇后纪下,,primary,,accepted,stated,,,CBDB 未见其档
+PS0141,90000003,works_extent,S0041,page,305,,primary,1,accepted,stated,,,《题吹弹歌舞图》二首;点校本
+PS0142,90000003,bio,S0041,page,304,,primary,,accepted,stated,,,"小传「丘文庄公室,攀丹唐家女」"
+PS0143,90000003,identity,S0041,page,304,,primary,,open,stated,,,"丘濬妻 CBDB 记金氏/吴氏,与唐氏说两存"
+PS0144,90000004,works_extent,S0144,,,,secondary_research,1,accepted,stated,,,"《答外》一首,署郭晖妻"
+PS0145,90000004,identity,S0144,,,,secondary_research,,accepted,stated,,,"CBDB 同名郭晖系男性,非其人"
+PS0146,90000005,works_extent,S0050,,,,primary,1,accepted,stated,,,《满庭芳》《霜天晓角》二阕
+PS0147,90000005,place,S0050,,,,primary,,accepted,stated,,,岳州
+PS0148,90000006,works_extent,S0001,,,,primary,1,accepted,stated,,,《题玉泉溪》一首;以驿名题署
+PS0151,90000012,works_extent,S0109,juan,二十七,,primary,1,disputed,traditionally,,,"《怨诗》一首;注谓古辞,归属有异说"
+PS0152,90000012,bio,S0112,section,外戚传,,primary,,accepted,stated,,,成帝妃嫔;传未及此诗
+PS0153,90000012,identity,S0109,juan,二十七,,primary,,accepted,stated,,,CBDB 未见其档
+PS0154,90000014,works_extent,S0144,juan,三七三六,,secondary_research,1,accepted,stated,,,《寄外》一首;点校本页45048
+PS0155,90000014,bio,S0181,,,,corroborating,,accepted,stated,,,本事:梦中寄书
+PS0156,90000014,identity,S0144,juan,三七三六,,secondary_research,,accepted,stated,,,以婚属称谓传世
+PS0157,90000016,works_extent,S0021,juan,一百二十八,,primary,1,accepted,stated,,,《寄阮郎》一首;隋九
+PS0158,90000016,identity,S0021,juan,一百二十八,,primary,,accepted,stated,,,CBDB 未见其档
+PS0159,90000017,works_extent,S0021,juan,一百六,,primary,1,accepted,stated,,,《饯别自解》一首
+PS0160,90000017,bio,S0021,juan,一百六,,primary,,accepted,stated,,,"陈后主妹,徐德言妻"
+PS0161,90000017,identity,S0021,juan,一百六,,primary,,accepted,stated,,,CBDB 未见其档;徐德言亦未见
+PS0162,90000018,works_extent,S0006,section,闰集第四,,primary,1,accepted,stated,,,《无题》一首;原题误挂已订正
+PS0163,90000018,bio,S0006,section,闰集第四,,primary,,accepted,stated,,,"明世宗贵妃,京口人,谥庄"
+PS0164,90000018,identity,S0006,section,闰集第四,,primary,,accepted,stated,,,CBDB 未见其档
+PS0165,90000019,works_extent,S0021,juan,一百二十八,,primary,1,accepted,stated,,,《忆情人》一首;隋九
+PS0166,90000019,identity,S0021,juan,一百二十八,,primary,,accepted,stated,,,CBDB 未见其档
+PS0167,90000020,works_extent,S0006,section,闰集第四,,primary,1,accepted,stated,,,《忆家园一绝》《元宵》二首
+PS0168,90000020,bio,S0006,section,闰集第四,,primary,,accepted,stated,,,正德间杭州人;有《曲江莺啭集》
+PS0169,90000020,identity,S0006,section,闰集第四,,primary,,accepted,stated,,,CBDB 未见其档
+PS0170,90000021,works_extent,S0006,section,闰集第四,,primary,1,accepted,stated,,,《述怀》一首;第三句一字从语料
+PS0171,90000021,bio,S0006,section,闰集第四,,primary,,accepted,stated,,,正统间扬州人;见《明诗粹选》
+PS0172,90000021,identity,S0006,section,闰集第四,,primary,,accepted,stated,,,CBDB 未见其档
+PS0173,90000022,works_extent,S0006,section,闰集第四,,primary,1,accepted,stated,,,"题壁残句二句,题作《句》"
+PS0174,90000022,identity,S0006,section,闰集第四,,primary,,accepted,stated,,,CBDB 未见其档
+PS0175,90000023,works_extent,S0006,section,闰集第四,,primary,1,accepted,stated,,,《赠别傅生》见该书;另三首从语料署名
+PS0176,90000023,bio,S0006,section,闰集第四,,primary,,accepted,stated,,,"诗妓,善琴"
+PS0177,90000023,identity,S0006,section,闰集第四,,primary,,open,stated,,,"CBDB 118835/566358 同名同代,孰是无从判定"
+PS0178,90000028,works_extent,S0003,juan,八十一,八十四,primary,1,accepted,stated,,,《花心动》一首;著录「前調 阮逸女」
+PS0179,90000028,identity,S0003,juan,八十一,八十四,primary,,accepted,stated,,,CBDB 未见其档;署名以父名指称
+PS0180,90000029,works_extent,S0003,juan,十二,,primary,1,accepted,stated,,,"《清平乐令》一首;书题《江亭怨》,署「呉城龍女」"
+PS0181,90000029,identity,S0003,juan,十二,,primary,,accepted,stated,,,CBDB 未见其档
+PS0182,90000030,works_extent,S0050,,,,secondary_research,1,open,stated,,,"二首依语料署名;诸书卷目索引未见,待查"
+PS0183,90000030,identity,S0050,,,,secondary_research,,accepted,stated,,,CBDB 未见其档;未查史传
+PS0184,90000034,works_extent,S0023,section,初集壬集,,primary,1,accepted,stated,,,《绿窗诗》十八首;《句》系残句集合
+PS0185,90000034,works_extent,S0189,,,,corroborating,,accepted,stated,,,著录「傅若金妻孫蕙蘭 綠窗遺稿一卷」
+PS0186,90000034,bio,S0023,section,初集壬集,,primary,,accepted,stated,,,"名淑,傅若金妻;年二十三卒;籍贯不立"
+PS0187,90000034,identity,S0023,section,初集壬集,,primary,,accepted,stated,,,CBDB 未见其档
+PS0188,90000035,works_extent,S0045,juan,二集十六,,primary,1,accepted,stated,,,《与诸妹别》一首据该书;另十首从语料署名
+PS0189,90000035,bio,S0045,juan,二集十六,,primary,,accepted,stated,,,"「江寧教授塘第三女,陳省修室」;籍贯不立"
+PS0190,90000035,identity,S0045,juan,二集十六,,primary,,accepted,stated,,,CBDB 未见其档;父是否 58004 不作确认
+PS0191,90000037,works_extent,S0028,,,,primary,1,accepted,stated,,,《卜算子·答施酒监》一首;异文从语料
+PS0192,90000037,identity,S0028,,,,primary,,accepted,stated,,,CBDB 未见其档;身份未核
+PS0193,90000038,works_extent,S0003,,,,primary,1,accepted,stated,蔣氏,,"《减字木兰花·题雄州驿》一首,署「宋媛蔣氏」"
+PS0194,90000038,works_extent,S0010,juan,二十五,,corroborating,,accepted,stated,蔣興祖女,,署「蔣興祖女」
+PS0195,90000038,bio,S0003,juan,一百七,,primary,,accepted,stated,,,"义兴人,一云浙西"
+PS0196,90000038,identity,S0003,juan,一百七,,primary,,accepted,stated,,,CBDB 未见其档
+PS0197,90000039,works_extent,S0010,juan,二十五,,primary,1,accepted,stated,,,《好事近》一首坐实;《过龙门》《胜州令》从语料署名
+PS0198,90000039,bio,S0003,juan,一百七,,primary,,accepted,stated,,,"「鄭氏名意娘,楊思厚妻」;从书影作意"
+PS0199,90000039,identity,S0003,juan,一百七,,primary,,accepted,stated,,,CBDB 未见其档
+PS0200,90000040,works_extent,S0010,juan,二十五,,primary,1,accepted,stated,慕容嵓卿妻,,《浣溪沙》一首;语料署名脱一字
+PS0201,90000040,works_extent,S0003,,,,corroborating,,accepted,stated,慕容嵓卿妻,,同收
+PS0202,90000040,identity,S0010,juan,二十五,,primary,,accepted,stated,,,CBDB 未见其档
+PS0203,90000041,works_extent,S0003,,,,primary,1,accepted,stated,宋媛孫氏,,《风中柳》一首;《忆秦娥》另署郑文妻已并
+PS0204,90000041,bio,S0010,juan,二十五,,primary,,accepted,stated,鄭文妻孫氏,,秀州人;引《古杭杂记》
+PS0205,90000041,identity,S0003,juan,一百七,,primary,,accepted,stated,,,CBDB 未见其档;署名「孙夫人」易混
+PS0206,90000042,works_extent,S0010,juan,二十五,,primary,1,accepted,stated,陸游妾,,《生查子》一首;「眉上愁」异文存录
+PS0207,90000042,works_extent,S0003,,,,corroborating,,accepted,stated,,,同收
+PS0208,90000042,identity,S0010,juan,二十五,,primary,,accepted,stated,,,CBDB 未见其档
+PS0209,90000043,works_extent,S0003,,,,primary,1,accepted,stated,宋媛張淑芳,,"《更漏子》一首坐实,异文多;另二首从语料"
+PS0210,90000043,bio,S0003,juan,一百七,,primary,,accepted,stated,,,"「賈似道妾,後爲尼」"
+PS0211,90000043,identity,S0003,juan,一百七,,primary,,accepted,stated,,,"CBDB 608043 系清代男性,非其人"
+PS0212,90000044,works_extent,S0003,,,,primary,1,accepted,stated,戴復古妻,,《祝英台近》一首;调名「憐薄命」自注归属
+PS0213,90000044,identity,S0003,,,,primary,,accepted,stated,,,CBDB 未见其档
+PS0214,90000048,works_extent,S0006,section,闰集第四,,primary,1,accepted,stated,虎𨵿馬氏女,2026-08-26,"六首;原作百首,宋珏录传题《香魂集》"
+PS0215,90000048,identity,S0006,section,闰集第四,,primary,,accepted,stated,,,CBDB 未见其档;条目题「女」小传作「將家婦」并存
+PS0216,90000050,works_extent,S0001,section,無考女子,,primary,1,accepted,stated,劉氏婦,2026-08-28,《明月堂》二首
+PS0217,90000050,identity,S0001,section,無考女子,,primary,,accepted,stated,,,CBDB 未见其档;「婦」字照录
+PS0218,90000052,works_extent,S0126,juan,七,,primary,1,accepted,stated,蜀妓,2026-08-28,《鹊桥仙》一首;女性身份由本事自证
+PS0219,90000052,identity,S0126,juan,七,,primary,,open,stated,,,与「蜀中妓」(118628)是否同人不作判断
+PS0220,90000053,works_extent,S0001,section,無考女子,,primary,1,accepted,stated,長孫佐轉妻,2026-08-29,《答外》一首;题下小注本事
+PS0221,90000053,identity,S0001,section,無考女子,,primary,,accepted,stated,,,CBDB 未见其档;夫名仅见于此
+PS0222,90000054,works_extent,S0001,section,無考女子,,primary,1,disputed,stated,劉元載妻,2026-08-29,"《早梅》一首,题下注「一作觀梅女仙詩」,依书两存"
+PS0223,90000054,identity,S0001,section,無考女子,,primary,,accepted,stated,,,CBDB 未见其档
+PS0224,90000055,works_extent,S0001,section,無考女子,,primary,1,accepted,stated,李主簿姬,2026-08-29,"《寄诗》一首;附答诗系男性作,不收"
+PS0225,90000055,identity,S0001,section,無考女子,,primary,,accepted,stated,,,CBDB 未见其档;姓名该书亦未记
+PS0226,90000056,works_extent,S0001,section,無考女子,,primary,1,accepted,stated,誰氏女,2026-08-29,《题沙鹿门》一首
+PS0227,90000056,identity,S0001,section,無考女子,,primary,,accepted,stated,,,CBDB 未见其档;「誰氏女」系编者记法
+PS0228,90000057,works_extent,S0015,juan,九十三,,primary,1,accepted,stated,行剛,2026-08-31,《孟夏关中咏》一首
+PS0229,90000057,bio,S0015,juan,九十三,,primary,,accepted,stated,,,"号祗园,嘉兴人,比丘尼;「祗」从书影"
+PS0230,90000057,dynasty,S0015,juan,九十三,,primary,,open,stated,,,"生卒无考,暂系明;或已入清初"
+PS0231,90000057,identity,S0015,juan,九十三,,primary,,accepted,stated,,,"CBDB 别名祗园三档皆男性,非其人"
+PS0232,90000010,works_extent,S0105,,,,primary,1,accepted,stated,许穆夫人,,《载驰》一首
+PS0233,41576,works_extent,S0118,,,,primary,1,accepted,stated,王荆公女,,"《戏咏白罗系髻》;《寄父》据《魏泰诗话》,均自《王荆公年谱考略》引"
+PS0234,38653,works_extent,S0119,,,,primary,1,accepted,stated,荆公妻吳國夫人,,"《定风波》残句一首,自《王荆公年谱考略》引"
+PS0235,5008,works_extent,S0123,section,伊川文集卷六至八,,primary,1,accepted,stated,,,《闻雁》一首
+PS0236,90000024,works_extent,S0119,,,,primary,1,accepted,stated,劉天保妻,,"《句》一首,自《王荆公年谱考略》引"
+PS0237,90000026,works_extent,S0029,juan,一百一十,,primary,1,accepted,stated,盧士深妻崔林義之女,,《靧面辞》一首
+PS0238,93983,works_extent,S0001,juan,七百九十九,,primary,1,accepted,stated,趙氏,,"《古兴》三首;据署名与 CBDB 母子锚,未取书影"
+PS0239,90000031,works_extent,S0003,juan,三十七,四十,primary,1,accepted,stated,宋媛盧氏,,《蝶恋花》一首
+PS0240,118334,works_extent,S0003,juan,一百七,,primary,1,accepted,stated,蘇氏,,四首(更漏子/临江仙/鹊桥仙/踏莎行)
+PS0241,90000033,works_extent,S0003,juan,一,,primary,1,accepted,stated,唐妓柳氏,,《杨柳枝》一首;《全唐诗》两题并存
+PS0242,95200,works_extent,S0003,juan,九,十,primary,1,disputed,stated,唐女郎耿玉眞,,《菩萨蛮》一首;归属两说
+PS0243,93383,works_extent,S0001,section,無考女子,,primary,1,accepted,stated,張氏,,《寄夫》二首
+PS0244,90000049,works_extent,S0001,section,無考女子,,primary,1,accepted,stated,侯氏,,《绣龟形诗》一首
+PS0245,118618,works_extent,S0001,section,無考女子,,primary,1,accepted,stated,孫氏,,三首
+PS0246,118181,works_extent,S0001,section,無考女子,,primary,1,accepted,stated,廉氏,,三首
+PS0247,90000051,works_extent,S0001,section,無考女子,,primary,1,accepted,stated,張琰,,《春词二首》《句》《铜雀台》;《铜雀台》两存
+PS0248,90000009,works_extent,S0151,page,255,257,corroborating,,accepted,stated,朱玉仙,2026-09-04,引全文 14 首;另提篇名《梅花》《送别汪夫人芝仙李五姊》

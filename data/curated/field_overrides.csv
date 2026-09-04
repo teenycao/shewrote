@@ -1,0 +1,23 @@
+fo_id,person_id,field,value,source_id,locator_type,locator_value,locator_end,role,status,accessed,basis,note
+FO0001,338264,place,华亭,S0011,juan,八,,primary,accepted,,《闺秀词钞》卷八小传,"CBDB 籍贯字段空,据小传补"
+FO0002,56074,place,嘉定,S0011,juan,八,,primary,accepted,,《闺秀词钞》卷八本传,"CBDB 籍贯字段空,据本传补"
+FO0003,118846,place,遂宁,S0025,juan,十二,,primary,accepted,,《明诗别裁》卷十二小传,"CBDB 籍贯字段空;另档 566216 疑同人,未坐实"
+FO0004,122905,place,华阴,S0025,juan,十二,,primary,accepted,,《明诗别裁》卷十二小传,"CBDB 籍贯字段空,据小传补"
+FO0005,90000026,dynasty,北齐,S0029,juan,一百一十,,primary,accepted,,《古诗纪》卷一百一十题注,"南北朝订为北齐,据题注"
+FO0006,123170,place,南海,S0011,juan,八,,primary,accepted,,《闺秀词钞》卷八条目头,CBDB 籍贯字段空;与 566553 张乔是否同人未坐实
+FO0007,92613,place,洹水,S0001,section,無考女子,,primary,accepted,,《全唐诗》无考女子卷条目头,CBDB 籍贯字段空;洹水今地未考
+FO0008,568388,dynasty,明,S0007,juan,九十六,,primary,accepted,,《粤东诗海》卷九十六;《溟南诗选》点校本页309,"覆盖 CBDB「清」:夫符骆同黎瑜娘,同卷诸人皆明"
+FO0009,120268,place,江阴,S0011,juan,八,,primary,accepted,,《闺秀词钞》卷八小传,"CBDB 籍贯字段空,据小传补"
+FO0010,119301,dynasty,明,S0006,section,闰集,,primary,accepted,2026-08-27,《列朝诗集》闰集小传;《明季北略》,覆盖 CBDB「清」:事俱在明末;横跨甲申由展示层表达
+FO0011,118654,place,南海,S0001,section,女仙,,primary,accepted,2026-08-30,《全唐诗》女仙卷小传,"CBDB 籍贯字段空,据小传补;南海=唐广州南海县"
+FO0012,55167,place,钱塘,S0008,juan,一,,primary,accepted,,《柳絮集校补》卷一小传;《国朝杭郡诗辑》卷二十九,"CBDB 籍贯字段空,据小传补"
+FO0013,70120,place,潜山,S0008,juan,一,,primary,accepted,,《柳絮集校补》卷一小传,CBDB 籍贯字段空;父名与 CBDB 熊宝泰合
+FO0014,56228,place,泰州,S0012,juan,一百六十二,,primary,accepted,2026-09-02,《江苏诗徵》卷一百六十二;《柳絮集校补》卷一,"CBDB 籍贯字段空;父名从刻本,校补本作席镠女疑误"
+FO0015,54958,place,秀水,S0011,juan,一,,primary,accepted,,《闺秀词钞》卷一小传,CBDB 籍贯字段空;夫名与 CBDB 杨世功合
+FO0016,95302,place,电白,S0007,juan,九十七,,primary,accepted,2026-09-02,《粤东诗海》卷九十七小传;《柳絮集校补》卷一,CBDB 籍贯字段空;同名另档 566475 记电白
+FO0017,55482,birth_year,∅,S0012,juan,一百六十二,,primary,accepted,,《江苏诗徵》卷一百六十二;《京江耆旧集》卷十二,"CBDB 1649 系推算界值非生年,清空;确年无考"
+FO0018,55482,death_year,∅,S0012,juan,一百六十二,,primary,accepted,,《江苏诗徵》卷一百六十二;《京江耆旧集》卷十二,"CBDB 1671 系 1649+22 推得,清空;确年无考"
+FO0019,55482,dynasty,明末清初,S0012,juan,一百六十二,,primary,accepted,,《江苏诗徵》卷一百六十二;《京江耆旧集》卷十二,"生于明末可证,卒年跨 1644 与否不可证;标签读作明清之际"
+FO0020,55503,birth_year,∅,S0012,juan,一百六十二,,primary,accepted,,《江苏诗徵》卷一百六十二,"CBDB 1649 系派生值,清空;生年介于 1628–1649"
+FO0021,55510,birth_year,∅,S0022,juan,十二,,primary,accepted,,《京江耆旧集》卷十二,"CBDB 1649 系下界非生年,清空"
+FO0022,55514,birth_year,∅,S0022,juan,十二,,primary,accepted,,《京江耆旧集》卷十二,"CBDB 1649 系下界非生年,清空"

@@ -1,0 +1,58 @@
+cp_id,person_id,name,name_pinyin,dynasty,layer,corpus_author,corpus_title,source_id,locator_type,locator_value,locator_end,role,status,qualification,named_as,accessed,note
+CP0001,90000010,许穆夫人,Xu Mu Furen,先秦,B,诗经,载驰,S0105,,,,primary,accepted,stated,许穆夫人,,"《毛诗序》题许穆夫人作,《列女传》同;《泉水》《竹竿》不收"
+CP0002,41576,王氏(吴安持妻),Wang Shi (Wife of Wu Anchi),宋,A,王氏,戲咏白羅繫髻,S0118,,,,primary,accepted,stated,王荆公女,,据《王荆公年谱考略》所引;诗题非原书所载
+CP0003,41576,王氏(吴安持妻),Wang Shi (Wife of Wu Anchi),宋,B,王氏,戏咏白罗系髻,S0118,,,,primary,accepted,stated,王荆公女,,据《王荆公年谱考略》所引;诗题非原书所载
+CP0004,41576,王氏(吴安持妻),Wang Shi (Wife of Wu Anchi),宋,A,王氏,寄父,S0119,,,,primary,accepted,stated,吳安持妻蓬萊縣君,,据《王荆公年谱考略》所引;「依前」异文存录;题非原书所载
+CP0005,41576,王氏(吴安持妻),Wang Shi (Wife of Wu Anchi),宋,B,王氏,寄父,S0119,,,,primary,accepted,stated,吳安持妻蓬萊縣君,,据《王荆公年谱考略》所引;「依前」异文存录;题非原书所载
+CP0006,38653,吴国夫人,Wu Guo Furen,宋,A,吴氏1,定风波,S0119,,,,primary,accepted,stated,荆公妻吳國夫人,,据《王荆公年谱考略》所引;残句非完篇;词牌非原书所载
+CP0007,38653,吴国夫人,Wu Guo Furen,宋,B,吴氏1,定风波,S0119,,,,primary,accepted,stated,荆公妻吳國夫人,,据《王荆公年谱考略》所引;残句非完篇;词牌非原书所载
+CP0008,5008,上谷郡君,Shanggu Junjun,宋,A,侯氏,聞雁,S0123,section,伊川文集卷六至八,,primary,accepted,stated,,,《二程全书》所收;「雝雝」异体
+CP0009,5008,上谷郡君,Shanggu Junjun,宋,B,侯氏,闻雁,S0123,section,伊川文集卷六至八,,primary,accepted,stated,,,《二程全书》所收;「雝雝」异体
+CP0010,90000024,刘天保妻,Liu Tianbao Qi,宋,A,王氏,句,S0119,,,,primary,accepted,stated,劉天保妻,,据《王荆公年谱考略》所引;残句;小注「一作春去秋来」
+CP0011,90000024,刘天保妻,Liu Tianbao Qi,宋,B,王氏,句,S0119,,,,primary,accepted,stated,劉天保妻,,据《王荆公年谱考略》所引;残句;小注「一作春去秋来」
+CP0012,90000026,崔氏(卢士深妻),Cui Shi (Wife of Lu Shishen),南北朝,B,崔氏,靧面辞,S0029,juan,一百一十,,primary,accepted,stated,盧士深妻崔林義之女,,题注引虞世南史略
+CP0013,93983,赵氏(寇坦母),Zhao Shi (Mother of Kou Tan),唐,A,趙氏,古興 一,,,,,,accepted,stated,赵氏（寇坦母,,据署名「赵氏(寇坦母)」与 CBDB 93983 母子锚;未取书影
+CP0014,93983,赵氏(寇坦母),Zhao Shi (Mother of Kou Tan),唐,A,趙氏,古興 二,,,,,,accepted,stated,赵氏（寇坦母,,据署名「赵氏(寇坦母)」与 CBDB 93983 母子锚;未取书影
+CP0015,93983,赵氏(寇坦母),Zhao Shi (Mother of Kou Tan),唐,A,趙氏,古興 三,,,,,,accepted,stated,赵氏（寇坦母,,据署名「赵氏(寇坦母)」与 CBDB 93983 母子锚;未取书影
+CP0016,93983,赵氏(寇坦母),Zhao Shi (Mother of Kou Tan),唐,B,赵氏（寇坦母,古兴 其一,,,,,,accepted,stated,赵氏（寇坦母,,据署名「赵氏(寇坦母)」与 CBDB 93983 母子锚;未取书影
+CP0017,93983,赵氏(寇坦母),Zhao Shi (Mother of Kou Tan),唐,B,赵氏（寇坦母,古兴 其二,,,,,,accepted,stated,赵氏（寇坦母,,据署名「赵氏(寇坦母)」与 CBDB 93983 母子锚;未取书影
+CP0018,93983,赵氏(寇坦母),Zhao Shi (Mother of Kou Tan),唐,B,赵氏（寇坦母,古兴 其三,,,,,,accepted,stated,赵氏（寇坦母,,据署名「赵氏(寇坦母)」与 CBDB 93983 母子锚;未取书影
+CP0019,90000031,卢氏,Lu Shi,宋,A,卢氏,凤栖梧・蝶恋花,S0003,juan,三十七,四十,primary,accepted,stated,宋媛盧氏,,著录「前調 宋媛盧氏」;《词综》本事题泥溪驿;异文从语料
+CP0020,90000031,卢氏,Lu Shi,宋,B,卢氏,凤栖梧/蝶恋花 题泥溪驿,S0003,juan,三十七,四十,primary,accepted,stated,宋媛盧氏,,著录「前調 宋媛盧氏」;《词综》本事题泥溪驿;异文从语料
+CP0021,118334,延安夫人,Yanan Furen,宋,A,苏氏,更漏子,S0003,juan,一百七,,primary,accepted,stated,蘇氏,,「詞人姓氏·閨媛」小传;正文未逐字对校;异文存录
+CP0022,118334,延安夫人,Yanan Furen,宋,A,苏氏,临江仙,S0003,juan,一百七,,primary,accepted,stated,蘇氏,,「詞人姓氏·閨媛」小传;正文未逐字对校;异文存录
+CP0023,118334,延安夫人,Yanan Furen,宋,A,苏氏,鹊桥仙,S0003,juan,一百七,,primary,accepted,stated,蘇氏,,「詞人姓氏·閨媛」小传;正文未逐字对校;异文存录
+CP0024,118334,延安夫人,Yanan Furen,宋,A,苏氏,踏莎行,S0003,juan,一百七,,primary,accepted,stated,蘇氏,,「詞人姓氏·閨媛」小传;正文未逐字对校;异文存录
+CP0025,118334,延安夫人,Yanan Furen,宋,B,苏氏,更漏子 寄季玉妹,S0003,juan,一百七,,primary,accepted,stated,蘇氏,,「詞人姓氏·閨媛」小传;正文未逐字对校;异文存录
+CP0026,118334,延安夫人,Yanan Furen,宋,B,苏氏,临江仙 立春寄季顺妹,S0003,juan,一百七,,primary,accepted,stated,蘇氏,,「詞人姓氏·閨媛」小传;正文未逐字对校;异文存录
+CP0027,118334,延安夫人,Yanan Furen,宋,B,苏氏,鹊桥仙 寄季顺妹,S0003,juan,一百七,,primary,accepted,stated,蘇氏,,「詞人姓氏·閨媛」小传;正文未逐字对校;异文存录
+CP0028,118334,延安夫人,Yanan Furen,宋,B,苏氏,踏莎行 寄姊妹,S0003,juan,一百七,,primary,accepted,stated,蘇氏,,「詞人姓氏·閨媛」小传;正文未逐字对校;异文存录
+CP0029,90000033,柳氏,Liu Shi,唐,A,柳氏,荅韩翃,S0003,juan,一,,primary,accepted,stated,唐妓柳氏,,「楊柳枝」调下与韩翃《章台柳》并刊;卷一百五小传
+CP0030,90000033,柳氏,Liu Shi,唐,B,柳氏,荅韩翃,S0003,juan,一,,primary,accepted,stated,唐妓柳氏,,「楊柳枝」调下与韩翃《章台柳》并刊;卷一百五小传
+CP0031,95200,耿玉真,Geng Yuzhen,唐,A,耿玉真,菩萨蛮,S0003,juan,九,十,primary,disputed,stated,唐女郎耿玉眞,,"「菩薩蠻」调下著录;归属两说(卢绛梦兆),并存"
+CP0032,90000033,柳氏,Liu Shi,唐,A,柳氏,杨柳枝,S0003,juan,一,,primary,accepted,stated,唐妓柳氏,,「楊柳枝」调下与韩翃《章台柳》并刊;卷一百五小传
+CP0033,93383,张氏(彭伉妻),Zhang Shi (Wife of Peng Kang),唐,A,張氏,寄夫 一,S0001,section,無考女子,,primary,accepted,stated,張氏,2026-08-28,"小传「袁州人,評事彭伉妻」;CBDB 93383 夫彭伉合"
+CP0034,93383,张氏(彭伉妻),Zhang Shi (Wife of Peng Kang),唐,A,張氏,寄夫 二,S0001,section,無考女子,,primary,accepted,stated,張氏,2026-08-28,"小传「袁州人,評事彭伉妻」;CBDB 93383 夫彭伉合"
+CP0035,93383,张氏(彭伉妻),Zhang Shi (Wife of Peng Kang),唐,B,张氏,寄夫 其一,S0001,section,無考女子,,primary,accepted,stated,張氏,2026-08-28,"小传「袁州人,評事彭伉妻」;CBDB 93383 夫彭伉合"
+CP0036,93383,张氏(彭伉妻),Zhang Shi (Wife of Peng Kang),唐,B,张氏,寄夫 其二,S0001,section,無考女子,,primary,accepted,stated,張氏,2026-08-28,"小传「袁州人,評事彭伉妻」;CBDB 93383 夫彭伉合"
+CP0037,90000049,侯氏(张揆妻),Hou Shi (Wife of Zhang Kui),唐,A,侯氏,繡龜形詩,S0001,section,無考女子,,primary,accepted,stated,侯氏,,条目「邊將張揆〔一作暌〕妻」;CBDB 同名五档均非其人
+CP0038,90000049,侯氏(张揆妻),Hou Shi (Wife of Zhang Kui),唐,B,侯氏,绣龟形诗,S0001,section,無考女子,,primary,accepted,stated,侯氏,,条目「邊將張揆〔一作暌〕妻」;CBDB 同名五档均非其人
+CP0039,118618,孙氏(孟昌期妻),Sun Shi (Wife of Meng Changqi),唐,A,孫氏,聞琴,S0001,section,無考女子,,primary,accepted,stated,孫氏,,"小传「樂昌人,進士孟昌期妻,詩三首」;CBDB 118618 夫合;籍贯两读不立"
+CP0040,118618,孙氏(孟昌期妻),Sun Shi (Wife of Meng Changqi),唐,A,孫氏,白蠟燭詩,S0001,section,無考女子,,primary,accepted,stated,孫氏,,"小传「樂昌人,進士孟昌期妻,詩三首」;CBDB 118618 夫合;籍贯两读不立"
+CP0041,118618,孙氏(孟昌期妻),Sun Shi (Wife of Meng Changqi),唐,A,孫氏,謝人送酒,S0001,section,無考女子,,primary,accepted,stated,孫氏,,"小传「樂昌人,進士孟昌期妻,詩三首」;CBDB 118618 夫合;籍贯两读不立"
+CP0042,118618,孙氏(孟昌期妻),Sun Shi (Wife of Meng Changqi),唐,B,孙氏,闻琴,S0001,section,無考女子,,primary,accepted,stated,孫氏,,"小传「樂昌人,進士孟昌期妻,詩三首」;CBDB 118618 夫合;籍贯两读不立"
+CP0043,118618,孙氏(孟昌期妻),Sun Shi (Wife of Meng Changqi),唐,B,孙氏,白蜡烛诗,S0001,section,無考女子,,primary,accepted,stated,孫氏,,"小传「樂昌人,進士孟昌期妻,詩三首」;CBDB 118618 夫合;籍贯两读不立"
+CP0044,118618,孙氏(孟昌期妻),Sun Shi (Wife of Meng Changqi),唐,B,孙氏,谢人送酒,S0001,section,無考女子,,primary,accepted,stated,孫氏,,"小传「樂昌人,進士孟昌期妻,詩三首」;CBDB 118618 夫合;籍贯两读不立"
+CP0045,118181,廉氏,Lian Shi,唐,A,廉氏,峽中即事,S0001,section,無考女子,,primary,accepted,stated,廉氏,2026-08-22,"「無考女子」卷「廉氏 詩三首」;CBDB 118181 女唐;386753 系元代男性,非其人"
+CP0046,118181,廉氏,Lian Shi,唐,A,廉氏,懷遠,S0001,section,無考女子,,primary,accepted,stated,廉氏,2026-08-22,"「無考女子」卷「廉氏 詩三首」;CBDB 118181 女唐;386753 系元代男性,非其人"
+CP0047,118181,廉氏,Lian Shi,唐,A,廉氏,寄征人,S0001,section,無考女子,,primary,accepted,stated,廉氏,2026-08-22,"「無考女子」卷「廉氏 詩三首」;CBDB 118181 女唐;386753 系元代男性,非其人"
+CP0048,118181,廉氏,Lian Shi,唐,B,廉氏,峡中即事,S0001,section,無考女子,,primary,accepted,stated,廉氏,2026-08-22,"「無考女子」卷「廉氏 詩三首」;CBDB 118181 女唐;386753 系元代男性,非其人"
+CP0049,118181,廉氏,Lian Shi,唐,B,廉氏,怀远,S0001,section,無考女子,,primary,accepted,stated,廉氏,2026-08-22,"「無考女子」卷「廉氏 詩三首」;CBDB 118181 女唐;386753 系元代男性,非其人"
+CP0050,118181,廉氏,Lian Shi,唐,B,廉氏,寄征人,S0001,section,無考女子,,primary,accepted,stated,廉氏,2026-08-22,"「無考女子」卷「廉氏 詩三首」;CBDB 118181 女唐;386753 系元代男性,非其人"
+CP0051,90000051,张琰,Zhang Yan,唐,A,張琰,春詞二首 一,S0001,section,無考女子,,primary,accepted,stated,張琰,2026-08-22,「無考女子」卷「張琰 詩三首」;CBDB 两同名档孰是无从判定
+CP0052,90000051,张琰,Zhang Yan,唐,A,張琰,春詞二首 二,S0001,section,無考女子,,primary,accepted,stated,張琰,2026-08-22,「無考女子」卷「張琰 詩三首」;CBDB 两同名档孰是无从判定
+CP0053,90000051,张琰,Zhang Yan,唐,A,張琰,句,S0001,section,無考女子,,primary,accepted,stated,張琰,2026-08-22,「無考女子」卷「張琰 詩三首」;CBDB 两同名档孰是无从判定
+CP0054,90000051,张琰,Zhang Yan,唐,B,张琰,春词二首 其一,S0001,section,無考女子,,primary,accepted,stated,張琰,2026-08-22,「無考女子」卷「張琰 詩三首」;CBDB 两同名档孰是无从判定
+CP0055,90000051,张琰,Zhang Yan,唐,B,张琰,春词二首 其二,S0001,section,無考女子,,primary,accepted,stated,張琰,2026-08-22,「無考女子」卷「張琰 詩三首」;CBDB 两同名档孰是无从判定
+CP0056,90000051,张琰,Zhang Yan,唐,B,张琰,句,S0001,section,無考女子,,primary,accepted,stated,張琰,2026-08-22,「無考女子」卷「張琰 詩三首」;CBDB 两同名档孰是无从判定
+CP0057,90000051,张琰,Zhang Yan,唐,A,張琰,銅雀臺,S0001,section,無考女子,,primary,disputed,stated,張琰,2026-08-28,"原书两收(张琰/张瑛),题下互注「一作」,依原书两存"

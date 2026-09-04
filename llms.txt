@@ -1,0 +1,52 @@
+# SheWrote 她写过 — Women Poets of Premodern China
+
+> The first gender-annotated open dataset of classical Chinese poetry: 1,018 identified women poets (pre-Qin through Qing) and 10,889 poems attributed to them (10,589 deduplicated from the open corpora plus 300 we transcribed from public-domain editions; 12,246 poem occurrences before dedup), built by cross-matching open poetry corpora against the gender field of Harvard's China Biographical Database (CBDB). Chinese title: 中国古代才女——看得见的女性.
+
+Headline numbers: women wrote 0.35% of 333,427 Tang–Song poems (Layer A) and 1.5% of 763,506 pre-Qin-through-Qing poems (Layer B); both are lower bounds. Full method and caveats: docs/methodology.md.
+
+## Data files (all UTF-8, ready for pandas/SQL/grep)
+
+### data/out/women_profiles.csv (1,018 rows: 986 corpus + 32 supplement, one per woman; filter `supplement` != 1 for corpus-only) — also .json
+- `person_id` — CBDB person ID (stable key, joins to CBDB)
+- `name` — canonical name, traditional script (e.g. 朱淑真, 柳是 = 柳如是)
+- `name_pinyin` — romanized name
+- `dynasty` — 唐/宋/元/明/清 etc.
+- `birth_year`, `death_year`, `index_year` — years (CE; may be empty; ~30% have birth/death)
+- `aliases` — all recorded alternate names, `/`-separated (柳是 has 29: 柳如是/河東君/…)
+- `statuses` — social status labels from CBDB, `/`-separated (詩人/畫家/妓/道姑…; sparse, ~18%)
+- `place`, `x_coord`, `y_coord` — native place name and coordinates (~39% have coords)
+- `n_poems` — unique poems attributed to her in this dataset across both layers, deduplicated (median 3; 33% have exactly 1)
+- `layers` — A (Tang–Song corpus), B (pre-Qin→Qing corpus), or A/B
+- `corpus_names` — how she is signed in the corpora, `/`-separated (上官婉兒 signs as 上官昭容)
+- `in_mqww` — 1 if independently confirmed by McGill's Ming Qing Women's Writings (78% of the 986 corpus-matched women)
+
+### data/out/women_poems.csv (12,246 rows, one per poem occurrence; cross-corpus duplicates retained by design)
+Tang–Song poems appear in both layers, so rows > unique poems; deduplicating by (person, normalized title, text prefix) yields 10,589 unique poems from the corpora (this figure covers the corpora only and excludes the 300 supplement poems); rare upstream duplicates may also remain — `women_profiles.n_poems` uses the deduplicated count.
+- `layer` — A or B (layers overlap for Song-era works; do not sum across layers)
+- `dynasty` — corpus era label of the author
+- `person_id`, `name` — resolved woman author (joins to women_profiles)
+- `corpus_author` — the signature as it appears in the source corpus
+- `title` — poem title; for ci 词 this is often the tune name 词牌, not a topic
+- `text` — full text, lines separated by `/`; Layer A traditional script, Layer B simplified
+
+### data/out/stats.json
+Machine-readable headline numbers per layer: totals, bucket distribution (resolved / multi_consensus / unmatched / anonymous / shi_pattern…), female shares, per-author averages.
+
+## How to answer common questions
+
+- "Poems about sisters / 姐妹情?" → grep `title` for 姊|妹 (e.g. 贾蓬莱《谢姊惠鞋》); themes are best searched in `title` by keyword: 悼|哭 (mourning), 送|寄|赠 (parting/letters), 题…图|画 (on paintings), 梦 (dreams), 舟|泊|道中 (travel).
+- Beware: tune names 词牌 contain misleading keywords (如梦令 is not about dreams, 一剪梅 not about plums). Strip common tune names before keyword-classifying titles; see scripts/theme_landscape.py for a vetted 105-tune blocklist and 16-category taxonomy.
+- "Who is X?" → look up women_profiles by `name` or search `aliases` (try both scripts: 柳如是 traditional/simplified; use OpenCC t2s to normalize).
+- Counting: use Layer B alone for pre-Qin→Qing claims (976 women, 11,770 poems incl. gender-consensus bucket); 986 is the cross-layer union incl. curated recoveries, 1,018 the total with supplement rows.
+- 261 poems signed "X氏" (surname + shi, no personal name) are deliberately NOT in these files — flagged, not guessed. Multiple different women may share one such signature.
+
+## License & citation
+
+Mixed licensing by layer — see LICENSE and data/README.md#license-map for the file/table/column map. In brief: code MIT; the historical poem texts are believed to be in the public domain (digitized files via the MIT-licensed upstream corpora); CBDB-derived fields (matching columns, biographical fields) CC BY-NC-SA 4.0 per CBDB; SheWrote's independently verified structured data (data/curated/) CC BY 4.0; SheWrote's original prose (README, docs) CC BY-NC-SA 4.0; reader-facing annotation prose is website-only, all rights reserved. Attribute as "SheWrote (她写过), https://shewrote.teenycao.com", built on CBDB / MQWW / chinese-poetry / Werneror-Poetry.
+
+## Repository map
+
+- README.md / README.zh.md — overview, figures
+- docs/methodology.md — full pipeline, buckets, validation, why the numbers are lower bounds
+- scripts/ — reproducible pipeline: build_match.py → build_release.py → build_profiles.py; theme_landscape.py / theme_stats.py (theme taxonomy & stats); count_shi_pattern.py (surname-only attribution count)
+- article/figs/ — bilingual charts (zh at root, en/ subfolder)

@@ -1,0 +1,69 @@
+al_id,alias,person_id,kind,pinyin,source_id,locator_type,locator_value,locator_end,role,status,accessed,note
+AL0001,則天皇后,93663,signature,,S0110,,,,primary,accepted,,《旧唐书》本纪立传称谓;CBDB 93663
+AL0002,武曌,93663,signature,,,,,,,accepted,,武则天所造名;CBDB 93663
+AL0003,則天大聖皇帝,93663,feature,,,,,,,accepted,,"705 年中宗所上尊号,作字号位;余十三头衔存别名"
+AL0004,蔡文姬,135022,search,,S0107,,,,primary,accepted,,《后汉书·列女传》名琰字文姬;补检索
+AL0005,魏夫人,21699,signature,,,,,,,accepted,,曾布妻魏玩通称;CBDB 21699 夫曾布合;十五首逐首核对
+AL0006,魏夫人,21699,search,,,,,,,accepted,,补检索别名
+AL0007,魏玩,21699,display,Wei Wan,S0157,,,,secondary_research,accepted,,"MQWW 与胡文楷著录作魏玩,依通名作展示名"
+AL0008,萧观音,43908,signature,,,,,,,accepted,,"CBDB 43908 正名系婚属描述,依通名并档"
+AL0009,萧观音,43908,display,Xiao Guanyin,,,,,,accepted,,依通名作展示名
+AL0010,萧瑟瑟,43926,signature,,,,,,,accepted,,CBDB 43926 别名「瑟瑟」
+AL0011,萧瑟瑟,43926,display,Xiao Sese,,,,,,accepted,,依通名作展示名
+AL0012,苏伯玉妻,135438,signature,,,,,,,disputed,,"CBDB 135438「某氏(苏伯玉妻)」;断代东汉从 CBDB,一说晋"
+AL0013,苏伯玉妻,135438,display,Su Boyu Qi,,,,,,accepted,,"其名不存,用婚属通称作展示名"
+AL0014,吉中孚妻张氏,93376,search,,S0001,juan,七百九十九,,primary,accepted,,《全唐诗》卷七百九十九小传「吉中孚妻」;补检索
+AL0015,张夫人,93376,display,Zhang Furen,S0001,juan,七百九十九,,primary,accepted,,"《全唐诗》卷七百九十九署「张夫人」,依通名作展示名"
+AL0016,张夫人,93376,signature,,S0001,juan,七百九十九,,primary,accepted,,《全唐诗》署名;CBDB 93376 别名张夫人、夫吉中孚合
+AL0017,关盼盼,92714,signature,,,,,,,accepted,,"CBDB 92714 夫张建封;《燕子楼三首》归属未决不收,实收二首"
+AL0018,王妃,122093,display,Wang Fei,,,,,,accepted,,CBDB 122093 括号系消歧;与王庄妃(90000018)非一人
+AL0019,王妃,122093,signature,,S0006,section,闰集第四,,primary,accepted,,"本传「王妃,燕京人」;CBDB 122093 夫朱厚照"
+AL0020,苏蝉翼,135188,signature,,S0021,juan,一百二十八,,primary,disputed,,"CBDB 记北齐,《诗纪》编入隋九;从隋,北齐说存"
+AL0021,杨皇后,4221,signature,,S0116,juan,十二,,primary,accepted,,本传会稽人;CBDB 4221 会稽、兄杨次山、夫赵扩合
+AL0022,杨皇后,4221,display,Yang Huanghou,S0116,juan,十二,,primary,accepted,,依《全浙诗话》与署名作展示名;专指宋宁宗皇后
+AL0023,恭圣仁烈皇后,4221,search,,S0116,juan,十二,,primary,accepted,,谥号;补检索
+AL0024,杨太后,4221,search,,,,,,,accepted,,尊号;补检索
+AL0025,董如兰（畹仙,338264,signature,,,,,,,accepted,,署名括号未闭合;CBDB 338264 夫孙志儒记继室合
+AL0026,畹仙,338264,feature,,S0011,juan,八,,primary,accepted,,"小传「如兰字畹仙」;CBDB 别名空,据补"
+AL0027,王氏（卫敬瑜妻,134681,signature,,S0100,juan,七十四,,primary,accepted,,"「王整之姊,适敬瑜」;CBDB 134681 兄夫合;「玉京」来源待考"
+AL0028,卫敬瑜妻王氏,134681,feature,,S0100,juan,七十四,,primary,accepted,,"史传称谓,置字号位;二书未见其名"
+AL0029,丁瑜（静娴,56391,signature,,,,,,,accepted,,署名括号未闭合;CBDB 56391 别名静娴合;565219 是否同人未判
+AL0030,吴国夫人,38653,display,Wu Guo Furen,S0119,,,,primary,accepted,,据《魏泰诗话》「荆公妻吴国夫人」作展示名
+AL0031,王安石妻,38653,search,,,,,,,accepted,,补检索别名(CBDB 正名形态)
+AL0032,吴氏,38653,search,,,,,,,accepted,,补检索别名(本姓)
+AL0033,上谷郡君,5008,display,Shanggu Junjun,S0123,,,,primary,accepted,,据程颐《上谷郡君家传》追封作展示名
+AL0034,侯氏,5008,search,,,,,,,accepted,,"补检索别名(本姓,亦为语料署名)"
+AL0035,程颐母,5008,search,,,,,,,accepted,,补检索别名(以程颢程颐之母见于文献)
+AL0036,程珦妻,5008,search,,,,,,,accepted,,补检索别名(CBDB 正名形态)
+AL0037,王安石女,41576,search,,,,,,,accepted,,补检索别名(以王安石之女见于文献)
+AL0038,吴安持妻,41576,search,,,,,,,accepted,,补检索别名(夫系称谓)
+AL0039,蓬莱县君,41576,search,,S0119,,,,primary,disputed,,"《魏泰诗话》封号;《墨庄漫录》作长安县君,两说未判"
+AL0040,杨安人黄氏,118846,signature,,S0025,juan,十二,,primary,accepted,,冠夫姓封号形署名;CBDB 118846 父黄珂、夫杨慎合
+AL0041,黄峨,118846,display,Huang E,,,,,,accepted,,"文献通名;566216 疑同人重复,不作断言"
+AL0042,韩安人屈氏,122905,signature,,S0025,juan,十二,,primary,accepted,,封号形署名;CBDB 122905 夫韩邦靖合
+AL0043,屈安人,122905,display,Qu Anren,S0025,juan,十二,,primary,accepted,,"条目头作「屈安人」,用其本人封号作展示名"
+AL0044,冯淑妃,134636,signature,,S0029,juan,一百一十,,primary,accepted,,题注「冯淑妃名小怜」;CBDB 134636;夫陈叔宝一说待查
+AL0045,卢士深妻崔氏,90000026,search,,S0029,juan,一百一十,,primary,accepted,2026-08-09,条目头原形入检索别名
+AL0046,潘氏（裘致中妻,118801,signature,,,,,,,accepted,,署名括号未闭合;CBDB 118801 夫裘致中合;未取书影
+AL0047,裘致中妻,118801,search,,,,,,,accepted,,补检索别名(夫系称谓)
+AL0048,潘氏,118801,search,,,,,,,accepted,,补检索别名(本姓)
+AL0049,蒋英（蕊仙,89542,signature,,,,,,,accepted,,署名括号未闭合;CBDB 89542 别名蕊仙合;未取书影
+AL0050,蕊仙,89542,search,,,,,,,accepted,,补检索别名(CBDB 别名)
+AL0051,仙蕊,89542,search,,,,,,,accepted,,补检索别名(CBDB 别名异序形)
+AL0052,刘氏（杜羔妻,92613,signature,,S0001,section,無考女子,,primary,accepted,,署名括号未闭合;CBDB 92613 夫杜羔合;四首书影目验
+AL0053,赵氏(杜羔妻),92613,display,Zhao Shi (Wife of Du Gao),S0001,section,無考女子,,primary,disputed,,"条目头作赵氏,CBDB 作刘氏;姓氏两说,展示从所据本"
+AL0054,杜羔妻,92613,search,,,,,,,accepted,,补检索别名(夫系称谓)
+AL0055,刘氏(杜羔妻),92613,search,,,,,,,disputed,,异说姓氏;补检索
+AL0056,盛氏（盛进士女,120268,signature,,S0011,juan,八,,primary,accepted,,署名粘入「盛进士女」;CBDB 120268 别名蓑衣道人合;朝代未详
+AL0057,蓑衣道人,120268,search,,S0011,juan,八,,primary,accepted,2026-08-13,"自号,见小传;名系墨钉,不补字"
+AL0058,闽后陈氏,93612,signature,,S0003,juan,一,,primary,accepted,,位号署名;著录「闽宫人陈金凤」;CBDB 93612
+AL0059,延安夫人,118334,display,Yanan Furen,S0003,juan,一百七,,primary,accepted,,"「世称延安夫人」,依封号作展示名"
+AL0060,苏氏,118334,search,,,,,,,accepted,,"语料与《历代诗余》署名,补检索"
+AL0061,虎关马氏女,90000048,search,,S0006,section,闰集第四,,primary,accepted,,条目原题入检索别名
+AL0062,鲍氏君徽,94859,signature,,S0001,,,,primary,accepted,,诗部署名异写;书影目验
+AL0063,鲍氏君[徽]微,94859,signature,,S0001,,,,primary,accepted,,"乐府部署「鲍氏君微」,语料加校正方括号"
+AL0064,武氏（文太青妻,122693,signature,,S0006,section,闰集,,primary,accepted,,"署名括号未闭合;「文太青妻武氏」八首;CBDB 122693 与 233754 系重复档,以 122693 为准"
+AL0065,邓氏（文太青继室,119301,signature,,S0006,section,闰集,,primary,accepted,,署名括号未闭合;实名邓太妙;CBDB 119301 祖邓愈、夫文翔青合
+AL0066,郑文妻,90000041,signature,,S0010,juan,二十五,,primary,accepted,,「郑文妻孙氏」;同人另署「孙夫人」
+AL0067,崔公达,94502,signature,,S0001,section,無考女子,,primary,accepted,,原书自注「一作逹」;CBDB 94502 别名含崔公达;339332 系薄重档
+AL0068,冯娴,55167,display,Feng Xian,S0008,juan,一,,primary,accepted,,"所据书与语料作「冯娴」,CBDB 作「冯嫺」,依通名作展示名"
