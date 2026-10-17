@@ -72,7 +72,7 @@ python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 
 数据集已在 Zenodo 存档;每个 Zenodo release 自动获得版本 DOI(仅更新 GitHub 的修订不另行存档)。
 
-- **引用最新存档版本**:Teeny Cao. (2026). *SheWrote 她写过: Women Poets of Premodern China* (v1.5.52) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.22273741
+- **引用最新存档版本**:Teeny Cao. (2026). *SheWrote 她写过: Women Poets of Premodern China* (v1.6.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.22292020
 - **引用所有版本**(恒定 DOI):https://doi.org/10.5281/zenodo.21740481;机器可读元数据见 [CITATION.cff](CITATION.cff)。
 - 学术引用不替代 [LICENSE](LICENSE) 要求的 CC 署名;非学术使用请署名「她写过 SheWrote(shewrote.teenycao.com)」。
 
