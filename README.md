@@ -72,7 +72,7 @@ python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 
 Archived on Zenodo; each Zenodo release gets a version DOI (GitHub-only revisions are not separately archived).
 
-- **Cite the latest archived version**: Teeny Cao. (2026). *SheWrote 她写过: Women Poets of Premodern China* (v1.5.52) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.22273741
+- **Cite the latest archived version**: Teeny Cao. (2026). *SheWrote 她写过: Women Poets of Premodern China* (v1.6.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.22292020
 - **Cite all versions** (concept DOI): https://doi.org/10.5281/zenodo.21740481 — see [CITATION.cff](CITATION.cff) for machine-readable metadata.
 - Academic citation does not replace the CC attribution required by [LICENSE](LICENSE); for non-academic reuse, attribute as *SheWrote (她写过), https://shewrote.teenycao.com*.
 
